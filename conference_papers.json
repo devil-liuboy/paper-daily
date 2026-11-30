@@ -1,6 +1,6 @@
 {
-  "generated_at": "Sun, 29 Nov 2026 08:30:44 +0000",
-  "generated_at_iso": "2026-11-29T08:30:44.789364+00:00",
+  "generated_at": "Mon, 30 Nov 2026 09:40:05 +0000",
+  "generated_at_iso": "2026-11-30T09:40:05.468615+00:00",
   "config_source": "file",
   "data_kind": "conference",
   "topics": [
@@ -162,22 +162,22 @@
   ],
   "papers": [],
   "stats": {
-    "candidate_paper_count": 509,
-    "daily_candidate_paper_count": 509,
+    "candidate_paper_count": 86,
+    "daily_candidate_paper_count": 86,
     "conference_candidate_paper_count": 0,
-    "raw_daily_candidate_count": 605,
-    "daily_outside_cutoff_count": 21,
+    "raw_daily_candidate_count": 100,
+    "daily_outside_cutoff_count": 0,
     "future_filtered_count": 0,
-    "daily_new_candidate_count": 461,
-    "daily_known_candidate_count": 48,
+    "daily_new_candidate_count": 83,
+    "daily_known_candidate_count": 3,
     "daily_backfill_days": 14,
     "daily_backfill_candidate_count": 0,
     "daily_backfill_added_count": 0,
     "min_daily_papers": 0,
-    "filtered_low_relevance_count": 75,
+    "filtered_low_relevance_count": 14,
     "days": 2,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-11-27T08:46:13.585622+00:00",
+    "collection_cutoff_iso": "2026-11-28T08:30:44.789364+00:00",
     "max_per_topic": 50,
     "max_new_papers": 10,
     "historical_daily_target": 4,
@@ -185,8 +185,8 @@
     "recent_new_count": 6,
     "already_collected_today": 0,
     "historical_query_window": [
-      "2021-10-31T08:30:44.789364+00:00",
-      "2022-10-31T08:30:44.789364+00:00"
+      "2025-10-31T09:40:05.468615+00:00",
+      "2026-10-31T09:40:05.468615+00:00"
     ],
     "max_new_conference_papers": 50,
     "sources": [
@@ -203,25 +203,27 @@
     "source_stats": {
       "arXiv": {
         "type": "arxiv",
-        "successful_fetches": 7,
-        "failed_fetches": 0
+        "successful_fetches": 2,
+        "failed_fetches": 5,
+        "last_error": "HTTP Error 503: Service Unavailable"
       },
       "arXiv history": {
         "type": "arxiv",
-        "successful_fetches": 7,
-        "failed_fetches": 0
+        "successful_fetches": 0,
+        "failed_fetches": 7,
+        "last_error": "HTTP Error 429: Unknown Error"
       }
     },
     "llm_enabled": true,
     "llm_attempt_count": 10,
     "llm_success_count": 10,
     "llm_failure_count": 0,
-    "summary_cache_hit_count": 28,
-    "summary_fallback_count": 20,
+    "summary_cache_hit_count": 0,
+    "summary_fallback_count": 3,
     "llm_concurrency": 2,
     "recent_history_days": 60,
-    "successful_fetches": 14,
-    "failed_fetches": 0,
+    "successful_fetches": 2,
+    "failed_fetches": 12,
     "successful_conference_fetches": 0,
     "failed_conference_fetches": 0,
     "skipped_cached_conference_years": 0,
@@ -246,13 +248,13 @@
       "budget_month": "2026-11",
       "budget_timezone": "Asia/Shanghai",
       "monthly_budget_cny": 10.0,
-      "accounted_cny": 2.610032,
-      "successful_calls_estimated_cny": 1.465054,
+      "accounted_cny": 2.67098,
+      "successful_calls_estimated_cny": 1.526002,
       "uncertain_reserved_cny": 1.144978,
-      "remaining_cny": 7.389968,
+      "remaining_cny": 7.32902,
       "daily_attempts": 10,
       "daily_attempt_limit": 10,
-      "monthly_attempts": 280,
+      "monthly_attempts": 290,
       "price_basis": "configured peak uncached prices; cache/off-peak discounts ignored",
       "model": "deepseek-flash"
     },
@@ -263,7 +265,7 @@
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 300,
     "max_data_bytes": 8388608,
-    "data_bytes": 9555,
+    "data_bytes": 9662,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
