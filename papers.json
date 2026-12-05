@@ -1,7 +1,7 @@
 {
-  "generated_at": "Fri, 04 Dec 2026 01:53:36 +0000",
-  "generated_at_iso": "2026-12-04T01:53:36.988343+00:00",
-  "last_successful_collection_at": "2026-12-04T01:53:36.988343+00:00",
+  "generated_at": "Sat, 05 Dec 2026 08:53:55 +0000",
+  "generated_at_iso": "2026-12-05T08:53:55.628099+00:00",
+  "last_successful_collection_at": "2026-12-05T08:53:55.628099+00:00",
   "config_source": "file",
   "data_kind": "daily",
   "seen_paper_keys": [
@@ -92,17 +92,20 @@
     "2605.06728",
     "2605.07234",
     "2605.07719",
+    "2605.15071",
     "2605.17757",
     "2605.18421",
     "2605.18740",
     "2605.19049",
     "2605.20342",
+    "2605.30126",
     "2606.03928",
     "2606.04511",
     "2606.08239",
     "2606.09864",
     "2606.10944",
     "2606.11078",
+    "2606.14277",
     "2606.15920",
     "2606.25760",
     "2606.28273",
@@ -116,6 +119,7 @@
     "2608.00232",
     "2608.06931",
     "2608.07525",
+    "2608.10489",
     "2608.25230",
     "2608.28699",
     "2609.01004",
@@ -246,6 +250,7 @@
     "2611.22591",
     "2611.22728",
     "2611.23615",
+    "2611.23881",
     "2611.24079",
     "2611.24578",
     "2611.24795",
@@ -324,77 +329,82 @@
     "2612.03825",
     "2612.03959",
     "2612.03972",
-    "2612.04357"
+    "2612.04357",
+    "2612.05289",
+    "2612.05939",
+    "2612.06007",
+    "2612.06109",
+    "2612.06293"
   ],
   "daily_selection": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "papers": [
       {
-        "id": "2612.03959",
-        "published": "2026-12-02T14:58:26Z",
+        "id": "2612.05289",
+        "published": "2026-12-03T09:06:02Z",
+        "best_match": {
+          "topic_id": "vlm_core"
+        }
+      },
+      {
+        "id": "2612.06109",
+        "published": "2026-12-03T17:24:48Z",
         "best_match": {
           "topic_id": "vlm_efficiency"
         }
       },
       {
-        "id": "2612.04357",
-        "published": "2026-12-02T18:59:45Z",
-        "best_match": {
-          "topic_id": "gui_agents"
-        }
-      },
-      {
-        "id": "2612.03972",
-        "published": "2026-12-02T15:05:26Z",
+        "id": "2612.06293",
+        "published": "2026-12-03T18:56:49Z",
         "best_match": {
           "topic_id": "vlm_core"
         }
       },
       {
-        "id": "2612.03825",
-        "published": "2026-12-02T13:31:25Z",
+        "id": "2612.06007",
+        "published": "2026-12-03T16:20:39Z",
+        "best_match": {
+          "topic_id": "vlm_efficiency"
+        }
+      },
+      {
+        "id": "2611.23881",
+        "published": "2026-11-18T05:32:52Z",
         "best_match": {
           "topic_id": "vlm_core"
         }
       },
       {
-        "id": "2611.41446",
-        "published": "2026-11-30T15:48:18Z",
+        "id": "2612.05939",
+        "published": "2026-12-03T15:42:09Z",
         "best_match": {
           "topic_id": "vlm_core"
         }
       },
       {
-        "id": "2612.02036",
-        "published": "2026-12-01T15:32:00Z",
-        "best_match": {
-          "topic_id": "context_kv"
-        }
-      },
-      {
-        "id": "2604.21911",
-        "published": "2026-04-23T17:54:36Z",
+        "id": "2605.15071",
+        "published": "2026-05-14T16:58:16Z",
         "best_match": {
           "topic_id": "vlm_core"
         }
       },
       {
-        "id": "2607.20981",
-        "published": "2026-07-23T07:03:33Z",
+        "id": "2605.30126",
+        "published": "2026-05-28T15:57:31Z",
         "best_match": {
-          "topic_id": "vlm_core"
+          "topic_id": "vlm_efficiency"
         }
       },
       {
-        "id": "2602.14209",
-        "published": "2026-02-15T16:07:51Z",
+        "id": "2608.10489",
+        "published": "2026-08-11T05:04:33Z",
         "best_match": {
-          "topic_id": "context_kv"
+          "topic_id": "vlm_efficiency"
         }
       },
       {
-        "id": "2509.16476",
-        "published": "2025-09-20T00:16:48Z",
+        "id": "2606.14277",
+        "published": "2026-06-12T08:58:58Z",
         "best_match": {
           "topic_id": "vlm_efficiency"
         }
@@ -949,8 +959,8 @@
         "why_relevant": "论文研究视觉语言模型的置信度校准与幻觉抑制，直接关联VLM多模态理解中的视觉语言对齐和视觉推理可靠性，其区分感知失败与推理错误的思路可迁移到GUI Agent对界面元素感知与操作推理的不确定性估计；但论文聚焦校准方法而非GUI场景或视频理解，与GUI Agent评测和训练的具体结合需人工复核。"
       },
       "first_seen_at": "2026-11-15T07:42:55.461046+00:00",
-      "last_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2405.13872v2",
@@ -1469,8 +1479,8 @@
         "why_relevant": "论文直接研究视觉 token 选择与压缩，并明确报告准确率、推理加速和峰值显存，符合研究方向对质量-效率权衡和分别记录指标的要求；其场景为 UI grounding，与 VLM/GUI Agent 推理优化高度相关；PosPad 对位置连续性的处理也与多模态 token 压缩中的位置信息保持问题直接相关。"
       },
       "first_seen_at": "2026-11-15T07:42:55.461046+00:00",
-      "last_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2411.18279v12",
@@ -1741,7 +1751,7 @@
         "why_relevant": "直接研究视觉 token 裁剪、全局信息驱动的 token 选择与极端压缩，与多模态推理效率方向密切相关；摘要报告了端到端加速和 FLOPs，而不只是 token 减少比例。准确率权衡、显存和实验条件仍需查阅全文核对。"
       },
       "first_seen_at": "2026-11-03T14:00:01.942467+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -2163,8 +2173,8 @@
         "why_relevant": "论文直接研究视觉语言模型对长视频的理解与高效多模态表示，涉及视觉 token 压缩、跨模态蒸馏和查询感知的视觉语言对齐，属于视频语言模型与多模态理解的核心议题；其免训练动态路由和预算约束下的 token 分配机制，可能迁移到 GUI Agent 的长屏幕录制或长操作轨迹理解场景。但论文聚焦视频时序压缩，未涉及 GUI 场景、空间理解或视觉指令微调，与 GUI Agent 的关联需人工复核其可迁移性。"
       },
       "first_seen_at": "2026-11-15T07:42:55.461046+00:00",
-      "last_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2612.04357v1",
@@ -2276,7 +2286,7 @@
         "llm_reason": "论文直接研究 computer-use agent 的屏幕定位与动作依据问题，属于 GUI grounding 与完整交互任务之间的关键环节；其反事实屏幕对训练与屏幕敏感度指标可用于评估智能体是否真正读屏，与 GUI 定位、截图理解、桌面操作和长流程任务成功率高度相关。"
       },
       "recommendation_kind": "recent",
-      "summary_status": "llm",
+      "summary_status": "cache",
       "summary_fingerprint": "98daf72f8701e5dcdbd4b9066df9b0c24ab1fc4ed69de9fb425264cb73766a53",
       "chinese_summary": {
         "problem": "计算机使用智能体（CUA）在长流程桌面操作中，常根据指令和历史动作预测出任务上合理、却与当前屏幕内容不符的动作，即动作缺乏屏幕依据（ungrounded）。作者将其归因于对人类演示的模仿学习：演示中几乎每个动作都有效，智能体因此可能不读屏也能预测下一步。",
@@ -2287,7 +2297,7 @@
         "why_relevant": "论文直接研究 computer-use agent 的屏幕定位与动作依据问题，属于 GUI grounding 与完整交互任务之间的关键环节；其反事实屏幕对训练与屏幕敏感度指标可用于评估智能体是否真正读屏，与 GUI 定位、截图理解、桌面操作和长流程任务成功率高度相关。"
       },
       "first_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -2422,8 +2432,8 @@
         "why_relevant": "论文直接研究 GUI grounding 中 VLM 预测的不确定性量化与 conformal 点击安全区域，属于静态 grounding 评测范畴，与我的第一优先方向（GUI 定位、截图理解、动作规划中的可靠性）高度相关；其拒答、校准和误点严重度排序机制可用于长流程任务中的错误恢复与安全点击。但需注意它聚焦单步 grounding 而非完整交互任务成功率、跨步记忆或跨应用泛化，部署成本方面也只报告了几何半径变化，因此对完整 computer-use agent 流程的相关性需结合全文判断。"
       },
       "first_seen_at": "2026-11-15T07:42:55.461046+00:00",
-      "last_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2504.07981v1",
@@ -2687,8 +2697,8 @@
         "why_relevant": "论文直接研究解码期 KV cache 淘汰与 token 重要性评分，属于 KV cache 压缩/淘汰方向，并面向长序列推理效率，与研究方向高度一致；但需人工复核其是否报告实际端到端延迟或内存收益，以及是否覆盖 VLM 场景。"
       },
       "first_seen_at": "2026-11-20T08:16:26.263944+00:00",
-      "last_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2609.03158v1",
@@ -2817,8 +2827,8 @@
         "why_relevant": "该工作直接研究视觉 token 剪枝与压缩，关注压缩后信息覆盖和质量保持，与视觉 token 选择、合并及 VLM 推理效率方向高度相关；但其摘要未报告端到端延迟、KV 规模或整卡显存，效率收益需进一步核验。"
       },
       "first_seen_at": "2026-11-20T08:16:26.263944+00:00",
-      "last_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2609.01004v1",
@@ -2948,8 +2958,8 @@
         "why_relevant": "直接针对视觉 token 剪枝与压缩这一核心方向，涉及 token 选择、文本引导保留策略与多模态推理效率；其高范数离群 token 分析可为视觉 token 选择/合并提供新判据，且覆盖图像与视频基准，与 VLM 推理优化高度相关。但摘要缺少延迟、显存与 KV 规模的实测，需人工复核其效率证据是否满足“不能以 token 减少比例替代实际加速”的要求。"
       },
       "first_seen_at": "2026-11-20T08:16:26.263944+00:00",
-      "last_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2503.14075v3",
@@ -4119,19 +4129,19 @@
         "ranking_score": 0.9472
       },
       "recommendation_kind": "historical",
-      "summary_status": "failed",
+      "summary_status": "fallback",
       "summary_fingerprint": "2943b81239e578d6c34138a1ff7c56acbdaa4a48ccbc3658800d613ff3240554",
       "chinese_summary": {
-        "problem": "模型摘要生成失败或被预算限制，本篇保留来源摘要，等待后续重试。",
+        "problem": "本篇未进入本次模型摘要额度，保留来源摘要供阅读。",
         "method": "Large Vision-Language Models (LVLMs) rely extensively on Visual Instruction Tuning (VIT) to elicit their multimodal reasoning capabilities.",
-        "innovation": "尚未生成模型创新点总结，请查看原文。",
+        "innovation": "本次未调用模型提取创新点。",
         "evidence": "来源摘要可在论文原文中核验。",
         "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
         "why_relevant": "关键词命中：vision-language model、multimodal reasoning、visual instruction tuning；arXiv 分类重合：cs.CL、cs.CV"
       },
       "first_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "last_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2502.11427v1",
@@ -4377,19 +4387,19 @@
         "ranking_score": 0.936
       },
       "recommendation_kind": "historical",
-      "summary_status": "failed",
+      "summary_status": "fallback",
       "summary_fingerprint": "0477a9b83fed15064c39fc32449e07fb919185154258840ede9436b1f074a977",
       "chinese_summary": {
-        "problem": "模型摘要生成失败或被预算限制，本篇保留来源摘要，等待后续重试。",
+        "problem": "本篇未进入本次模型摘要额度，保留来源摘要供阅读。",
         "method": "Reasoning models improve accuracy through extended chains of thought, but their long outputs create a memory and compute bottleneck.",
-        "innovation": "尚未生成模型创新点总结，请查看原文。",
+        "innovation": "本次未调用模型提取创新点。",
         "evidence": "来源摘要可在论文原文中核验。",
         "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
         "why_relevant": "关键词命中：KV cache compression、KV cache eviction、sparse attention；arXiv 分类重合：cs.CL、cs.LG"
       },
       "first_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "last_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2311.10081v2",
@@ -5793,19 +5803,19 @@
         "ranking_score": 0.9104
       },
       "recommendation_kind": "historical",
-      "summary_status": "failed",
+      "summary_status": "fallback",
       "summary_fingerprint": "c7fa92a4a40abcad5f77b3ae195b58d1fcb8a4572846cd3b750da011d2b196bb",
       "chinese_summary": {
-        "problem": "模型摘要生成失败或被预算限制，本篇保留来源摘要，等待后续重试。",
+        "problem": "本篇未进入本次模型摘要额度，保留来源摘要供阅读。",
         "method": "Reinforcement learning (RL) provides a principled framework for improving Vision-Language Models (VLMs) on complex reasoning tasks.",
-        "innovation": "尚未生成模型创新点总结，请查看原文。",
+        "innovation": "本次未调用模型提取创新点。",
         "evidence": "来源摘要可在论文原文中核验。",
         "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
         "why_relevant": "关键词命中：vision-language model、visual reasoning；arXiv 分类重合：cs.AI、cs.CL、cs.CV"
       },
       "first_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "last_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2410.05243v3",
@@ -6317,8 +6327,8 @@
         "why_relevant": "该工作直接研究视觉 token 剪枝这一核心方向，且面向 VLM 下游具身控制场景，与视觉 token 选择、多模态推理效率主题高度一致；其冻结基座、只训练轻量剪枝器的设定便于控制模型条件比较质量与效率权衡。但需注意其效率证据以计算量和加速比为主，摘要未报告端到端延迟、整卡显存与 KV 规模，与研究方向中要求分别记录这些指标的口径存在差距，需人工复核全文实验细节。"
       },
       "first_seen_at": "2026-11-13T07:42:49.398641+00:00",
-      "last_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2604.28123v4",
@@ -6455,6 +6465,132 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2605.15071v1",
+      "source": "arXiv",
+      "title": "On the Cultural Anachronism and Temporal Reasoning in Vision Language Models",
+      "authors": [
+        "Mukul Ranjan",
+        "Prince Jha",
+        "Khushboo Kumari",
+        "Zhiqiang Shen"
+      ],
+      "summary": "Vision-Language Models (VLMs) are increasingly applied to cultural heritage materials, from digital archives to educational platforms. This work identifies a fundamental issue in how these models interpret historical artifacts. We define this phenomenon as cultural anachronism, the tendency to misinterpret historical objects using temporally inappropriate concepts, materials, or cultural frameworks. To quantify this phenomenon, we introduce the Temporal Anachronism Benchmark for Vision-Language Models (TAB-VLM), a dataset of 600 questions across six categories, designed to evaluate temporal reasoning on 1,600 Indian cultural artifacts spanning prehistoric to modern periods. Systematic evaluations of ten state-of-the-art models reveal significant deficiencies on our benchmark, and even the best model (GPT-5.2) achieves only 58.7% overall accuracy. The performance gap persists across varying architectures and scales, suggesting that cultural anachronism represents a significant limitation in visual AI systems, regardless of model size. These findings highlight the disparity between current VLM capabilities and the requirements for accurately interpreting cultural heritage materials, particularly for non-Western visual cultures underrepresented in training data. Our benchmark provides a foundation for enhancing temporal cognition in multimodal AI systems that interact with historical artifacts. The dataset and code are available in our project page.",
+      "published": "2026-05-14T16:58:16Z",
+      "updated": "2026-05-14T16:58:16Z",
+      "paper_url": "http://arxiv.org/abs/2605.15071v1",
+      "pdf_url": "https://arxiv.org/pdf/2605.15071v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "seed_topic": "vlm_core",
+      "matches": [
+        {
+          "topic_id": "vlm_core",
+          "topic_name": "VLM 与多模态理解",
+          "score": 0.562,
+          "level": "medium",
+          "reason": "关键词命中：vision-language model、vision language model；arXiv 分类重合：cs.AI、cs.CL、cs.CV",
+          "keyword_hits": [
+            "vision-language model",
+            "vision language model"
+          ],
+          "priority": 1.6,
+          "ranking_score": 0.8992,
+          "llm_reason": "论文研究 VLM 的视觉理解与推理失败模式，并构建多模态评测基准，与“视觉推理、视觉语言对齐、多模态理解评测”方向直接相关；其“时间/文化语境推理”机制可迁移到 GUI Agent 中对界面状态与历史操作时序的理解与评测。但该基准聚焦文化遗产图像而非 GUI 或视频，方法上以评测为主、未提出训练或对齐新方法，与 GUI Agent 的可迁移性需人工复核，故相关性为中等。"
+        },
+        {
+          "topic_id": "ai_exploration",
+          "topic_name": "跨领域 AI 探索",
+          "score": 0.375,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CL、cs.CV",
+          "keyword_hits": [],
+          "priority": 0.65,
+          "ranking_score": 0.24375
+        },
+        {
+          "topic_id": "vlm_efficiency",
+          "topic_name": "多模态推理效率与视觉 Token 压缩",
+          "score": 0.323,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CL、cs.CV",
+          "keyword_hits": [],
+          "priority": 1.8,
+          "ranking_score": 0.5814
+        },
+        {
+          "topic_id": "context_kv",
+          "topic_name": "上下文与 KV Cache 压缩",
+          "score": 0.198,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CL",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.3168
+        },
+        {
+          "topic_id": "gui_agents",
+          "topic_name": "GUI Agent 与计算机操作",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CL、cs.CV",
+          "keyword_hits": [],
+          "priority": 2.0,
+          "ranking_score": 0.376
+        },
+        {
+          "topic_id": "agent_memory",
+          "topic_name": "长任务压缩与 Agent 记忆",
+          "score": 0.167,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CL",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.2672
+        },
+        {
+          "topic_id": "degraded_navigation",
+          "topic_name": "地下退化环境导航",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 0.25,
+          "ranking_score": 0.039
+        }
+      ],
+      "best_match": {
+        "topic_id": "vlm_core",
+        "topic_name": "VLM 与多模态理解",
+        "score": 0.562,
+        "level": "medium",
+        "reason": "关键词命中：vision-language model、vision language model；arXiv 分类重合：cs.AI、cs.CL、cs.CV",
+        "keyword_hits": [
+          "vision-language model",
+          "vision language model"
+        ],
+        "priority": 1.6,
+        "ranking_score": 0.8992,
+        "llm_reason": "论文研究 VLM 的视觉理解与推理失败模式，并构建多模态评测基准，与“视觉推理、视觉语言对齐、多模态理解评测”方向直接相关；其“时间/文化语境推理”机制可迁移到 GUI Agent 中对界面状态与历史操作时序的理解与评测。但该基准聚焦文化遗产图像而非 GUI 或视频，方法上以评测为主、未提出训练或对齐新方法，与 GUI Agent 的可迁移性需人工复核，故相关性为中等。"
+      },
+      "recommendation_kind": "historical",
+      "summary_status": "llm",
+      "summary_fingerprint": "69ee35c90670d49a9dd3876a266865bf574880201b755ea493e97b07106d345f",
+      "chinese_summary": {
+        "problem": "论文指出视觉语言模型在解读历史文物时，会使用时代错位的概念、材料或文化框架，作者将这一现象定义为“文化时代错置”，并试图量化该问题在时间推理上的严重程度。",
+        "method": "作者构建了 TAB-VLM 基准：包含 600 道题、覆盖六个类别，题目基于 1600 件从史前到现代的印度文化文物，用于评测 VLM 的时间推理能力；随后对十个先进模型进行系统评测，并比较不同架构与规模下的表现差异。",
+        "innovation": "提出“文化时代错置”这一针对历史文物解读的失败模式定义；构建面向非西方（印度）文化文物的时间推理评测基准 TAB-VLM，覆盖多时期与多问题类别；通过跨模型、跨架构与跨规模的系统评测，指出该缺陷与模型规模无关。",
+        "evidence": "作者报告：在 TAB-VLM 上系统评测十个先进模型，整体表现显著不足，最好的模型 GPT-5.2 仅达到 58.7% 总体准确率，且性能差距在不同架构与规模间持续存在。上述为作者报告结果，摘要未给出各模型逐项分数、评测协议细节或统计显著性，需阅读全文核验；无独立验证。",
+        "limitations": "基准仅覆盖印度文化文物，跨文化泛化性需验证；600 题、六类别的划分与题目难度分布、是否存在训练数据污染、评测提示与评分方式等细节摘要未说明；58.7% 的准确率需结合随机基线与类别分布解读；结论“与模型规模无关”需查看具体规模对比实验。",
+        "why_relevant": "论文研究 VLM 的视觉理解与推理失败模式，并构建多模态评测基准，与“视觉推理、视觉语言对齐、多模态理解评测”方向直接相关；其“时间/文化语境推理”机制可迁移到 GUI Agent 中对界面状态与历史操作时序的理解与评测。但该基准聚焦文化遗产图像而非 GUI 或视频，方法上以评测为主、未提出训练或对齐新方法，与 GUI Agent 的可迁移性需人工复核，故相关性为中等。"
+      },
+      "first_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2511.21688v2",
       "source": "arXiv",
       "title": "G$^2$VLM: Geometry Grounded Vision Language Model with Unified 3D Reconstruction and Spatial Reasoning",
@@ -6570,19 +6706,19 @@
         "ranking_score": 0.8992
       },
       "recommendation_kind": "historical",
-      "summary_status": "failed",
+      "summary_status": "fallback",
       "summary_fingerprint": "8d398bcde9e7ec5106e929c020ba47b446122a2251db4a4bcb9ac0f01abcf6d9",
       "chinese_summary": {
-        "problem": "模型摘要生成失败或被预算限制，本篇保留来源摘要，等待后续重试。",
+        "problem": "本篇未进入本次模型摘要额度，保留来源摘要供阅读。",
         "method": "Vision-Language Models (VLMs) still lack robustness in spatial intelligence, demonstrating poor performance on spatial understanding and reasoning tasks.",
-        "innovation": "尚未生成模型创新点总结，请查看原文。",
+        "innovation": "本次未调用模型提取创新点。",
         "evidence": "来源摘要可在论文原文中核验。",
         "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
         "why_relevant": "关键词命中：vision-language model、vision language model；arXiv 分类重合：cs.AI、cs.CL、cs.CV"
       },
       "first_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "last_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2407.21788v1",
@@ -7618,7 +7754,7 @@
         "why_relevant": "论文直接研究视觉token压缩，且面向循环VLM这一多模态推理场景，涉及token选择、聚合与跨调用信息保留，并报告了端到端延迟、峰值GPU显存和准确率保留率，与视觉token裁剪/选择/合并及VLM推理优化的方向高度一致；其循环结构下的跨调用选择机制也与多模态缓存和动态token重要性相关，值得进一步阅读以确认效率与质量权衡的实验细节。"
       },
       "first_seen_at": "2026-11-19T08:34:08.174012+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -7876,6 +8012,135 @@
       "first_seen_at": "2026-11-22T07:53:58.685622+00:00",
       "last_seen_at": "2026-12-01T17:11:40.269018+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2605.30126v1",
+      "source": "arXiv",
+      "title": "PARCEL: Pool-Anchored Resampling with Conditioned Elastic Queries for Efficient Vision-Language Understanding",
+      "authors": [
+        "Selim Kuzucu",
+        "Alessio Tonioni",
+        "Vasile Lup",
+        "Bernt Schiele",
+        "Federico Tombari",
+        "Muhammad Ferjad Naeem"
+      ],
+      "summary": "Large Vision-Language Models (LVLMs) map visual inputs into dense token sequences, imposing a quadratic computational bottleneck for inference. Elastic visual-token compression addresses this by training a single model that can run at multiple visual-token budgets. However, existing approaches struggle under aggressive compression. Spatial-only compression, as in nested pooling, behaves as an imperfect low-pass filter and induces spectral aliasing that obscures fine-grained detail. Query-only compression, as in nested query resampling, replaces explicit grid-aligned tokens with non-local summaries and substantially degrades spatial grounding. To resolve this representational conflict, we introduce PARCEL (Pool-Anchored Resampling with Conditioned Elastic Queries for Efficient Vision-Language Understanding), a visual tokenization architecture that dynamically partitions the labor of feature extraction. PARCEL establishes spatial pool tokens as low-frequency layout anchors and conditions elastic query tokens on these anchors through Pool-Conditioned Query Resampling. This encourages query tokens to focus on complementary visual features rather than redundant spatial mapping. Extensive evaluations across 27 benchmarks show that PARCEL improves the performance-efficiency Pareto frontier, consistently outperforming existing matryoshka baselines across visual-token budgets while preserving the \"train once, deploy anywhere\" paradigm.",
+      "published": "2026-05-28T15:57:31Z",
+      "updated": "2026-05-28T15:57:31Z",
+      "paper_url": "http://arxiv.org/abs/2605.30126v1",
+      "pdf_url": "https://arxiv.org/pdf/2605.30126v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "seed_topic": "vlm_efficiency",
+      "matches": [
+        {
+          "topic_id": "vlm_efficiency",
+          "topic_name": "多模态推理效率与视觉 Token 压缩",
+          "score": 0.487,
+          "level": "high",
+          "reason": "关键词命中：efficient vision-language；arXiv 分类重合：cs.CL、cs.CV、cs.LG",
+          "keyword_hits": [
+            "efficient vision-language"
+          ],
+          "priority": 1.8,
+          "ranking_score": 0.8766,
+          "llm_reason": "直接针对视觉 token 压缩与弹性 token 预算，属于视觉 token 选择/重采样与多模态推理效率方向；其空间池化与查询重采样的组合与动态 token 预算机制和视觉 token 压缩、VLM 加速高度相关，但需人工复核其效率测量是否包含实际延迟与显存。"
+        },
+        {
+          "topic_id": "vlm_core",
+          "topic_name": "VLM 与多模态理解",
+          "score": 0.456,
+          "level": "medium",
+          "reason": "关键词命中：vision-language model；arXiv 分类重合：cs.AI、cs.CL、cs.CV",
+          "keyword_hits": [
+            "vision-language model"
+          ],
+          "priority": 1.6,
+          "ranking_score": 0.7296
+        },
+        {
+          "topic_id": "context_kv",
+          "topic_name": "上下文与 KV Cache 压缩",
+          "score": 0.344,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CL、cs.LG",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.5504
+        },
+        {
+          "topic_id": "ai_exploration",
+          "topic_name": "跨领域 AI 探索",
+          "score": 0.344,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CL、cs.CV、cs.LG",
+          "keyword_hits": [],
+          "priority": 0.65,
+          "ranking_score": 0.2236
+        },
+        {
+          "topic_id": "agent_memory",
+          "topic_name": "长任务压缩与 Agent 记忆",
+          "score": 0.281,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CL、cs.LG",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.4496
+        },
+        {
+          "topic_id": "gui_agents",
+          "topic_name": "GUI Agent 与计算机操作",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CL、cs.CV",
+          "keyword_hits": [],
+          "priority": 2.0,
+          "ranking_score": 0.438
+        },
+        {
+          "topic_id": "degraded_navigation",
+          "topic_name": "地下退化环境导航",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 0.25,
+          "ranking_score": 0.039
+        }
+      ],
+      "best_match": {
+        "topic_id": "vlm_efficiency",
+        "topic_name": "多模态推理效率与视觉 Token 压缩",
+        "score": 0.487,
+        "level": "high",
+        "reason": "关键词命中：efficient vision-language；arXiv 分类重合：cs.CL、cs.CV、cs.LG",
+        "keyword_hits": [
+          "efficient vision-language"
+        ],
+        "priority": 1.8,
+        "ranking_score": 0.8766,
+        "llm_reason": "直接针对视觉 token 压缩与弹性 token 预算，属于视觉 token 选择/重采样与多模态推理效率方向；其空间池化与查询重采样的组合与动态 token 预算机制和视觉 token 压缩、VLM 加速高度相关，但需人工复核其效率测量是否包含实际延迟与显存。"
+      },
+      "recommendation_kind": "historical",
+      "summary_status": "llm",
+      "summary_fingerprint": "bb9db34264503b995a4c774d6a8ebabf0c3ebf74c6b00cb5534ae6fcb15ad2f1",
+      "chinese_summary": {
+        "problem": "弹性视觉 token 压缩在激进压缩预算下性能显著下降：仅空间压缩（嵌套池化）会引入频谱混叠、丢失细节，仅查询压缩（嵌套查询重采样）会以非局部摘要替代网格对齐 token，损害空间定位。",
+        "method": "提出 PARCEL 视觉 token 化架构：将空间池化 token 作为低频布局锚点，再通过 Pool-Conditioned Query Resampling 让弹性查询 token 以这些锚点为条件进行重采样，从而让查询 token 专注互补视觉特征而非重复空间映射；单一模型可在多个视觉 token 预算下运行。",
+        "innovation": "把空间池化与查询重采样的分工显式解耦：池化 token 承担低频布局锚定，查询 token 在其条件下提取互补特征，以缓解空间压缩的频谱混叠与查询压缩的空间定位退化；同时保持“一次训练、多预算部署”的弹性范式。",
+        "evidence": "作者报告在 27 个基准上评估，称 PARCEL 改善性能-效率帕累托前沿，并在各视觉 token 预算下持续优于现有 matryoshka 基线；摘要未给出具体准确率、延迟、显存或 token/KV 规模数字，也未说明基线配置与测量条件，证据细节不足，需阅读全文核实。",
+        "limitations": "摘要未报告端到端延迟、整卡显存、KV 规模等效率指标的具体测量值，也未说明 27 个基准的构成、压缩预算范围和与基线的公平对比条件；性能-效率权衡是否在真实推理系统中转化为实际加速需全文验证。",
+        "why_relevant": "直接针对视觉 token 压缩与弹性 token 预算，属于视觉 token 选择/重采样与多模态推理效率方向；其空间池化与查询重采样的组合与动态 token 预算机制和视觉 token 压缩、VLM 加速高度相关，但需人工复核其效率测量是否包含实际延迟与显存。"
+      },
+      "first_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2408.05646v2",
@@ -8376,8 +8641,8 @@
         "why_relevant": "论文直接研究视觉 token 剪枝与合并、剪枝后恢复以及联合压缩，属于视觉 token 压缩与 VLM 推理优化的核心议题；其区分 LLM 阶段加速与端到端首 token 延迟的做法，与研究方向强调不能用 token 减少比例替代实际加速、需分别记录延迟与 token 规模的要求一致；对编码器与 projector 移除位置的比较也直接关联视觉 token 选择/合并的位置策略。但摘要未给出准确率与显存数据，相关性高而证据细节需全文复核。"
       },
       "first_seen_at": "2026-11-24T10:46:27.146186+00:00",
-      "last_seen_at": "2026-12-02T22:34:14.039442+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2610.18858v1",
@@ -8507,6 +8772,267 @@
       "first_seen_at": "2026-11-13T07:42:49.398641+00:00",
       "last_seen_at": "2026-11-25T09:42:06.845672+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2608.10489v1",
+      "source": "arXiv",
+      "title": "When Vision Becomes Text: Visual Token Pruning via Cross-Modal Residual Guidance in VLMs",
+      "authors": [
+        "Congyang Ou",
+        "Ruike Song",
+        "Yang Zhou",
+        "Libo Sun",
+        "Haokui Zhang",
+        "Zhenbo Luo"
+      ],
+      "summary": "Abundant visual information strengthens vision-language model (VLM) perception, yet massive visual tokens raise inference costs. Existing visual token pruning methods rely on similarity-based guidance, which exploits pairwise text-vision and vision-vision token correlations for compression. However, such methods only capture local layer-level signals and overlook the whole inference process in VLM. In this paper, we revisit VLM inference and present a new efficient guidance scheme that complements similarity-based guidance. In particular, we identify a key observation: as LLM layers deepen, text tokens continuously aggregate visual information via self-attention and progressively absorb partial visual content into textual representations. To quantify this phenomenon, we propose Cross Modal Absorption (CMA) from a geometric representation perspective to measure how much visual information is absorbed by text, revealing that more visual tokens in deeper layers can be approximately explained by the text subspace. We accordingly propose Cross Modal Residual (CMR). It projects visual tokens onto the text subspace via Tikhonov regularized least squares and exploits reconstruction residuals to quantify visual information that cannot be explained by text. Finally, based on CMR, we present SIEVE, a training-free visual token compression method that combines CMR, text-attention relevance, and residual-space diversity to retain task-relevant and complementary tokens. Experiments on diverse VLM architectures verify the effectiveness of SIEVE. For instance, on LLaVA-NeXT-7B, SIEVE keeps only $11.1\\%$ of visual tokens while preserving $97.5\\%$ of the original average performance, achieving $3.62\\times$ prefill speedup, $2.49\\times$ end-to-end speedup, and a $6.02\\times$ KV-cache reduction.",
+      "published": "2026-08-11T05:04:33Z",
+      "updated": "2026-08-11T05:04:33Z",
+      "paper_url": "http://arxiv.org/abs/2608.10489v1",
+      "pdf_url": "https://arxiv.org/pdf/2608.10489v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "vlm_efficiency",
+      "matches": [
+        {
+          "topic_id": "vlm_efficiency",
+          "topic_name": "多模态推理效率与视觉 Token 压缩",
+          "score": 0.483,
+          "level": "high",
+          "reason": "关键词命中：visual token pruning、visual token compression；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "visual token pruning",
+            "visual token compression"
+          ],
+          "priority": 1.8,
+          "ranking_score": 0.8694,
+          "llm_reason": "论文直接研究视觉 token 压缩与选择，属于研究方向的核心主题；其免训练、基于跨模态残差的选择机制可与视觉 token 裁剪、选择、合并方法对比；摘要报告了 token 保留比例、prefill/端到端加速和 KV-cache 缩减，符合需要分别记录准确率、延迟、token/KV 规模的要求。但摘要未涉及动态分辨率、多模态缓存管理或 GUI Agent 场景，相关性与这些子方向为中等，需要全文确认其评测是否覆盖质量-效率权衡的受控条件。"
+        },
+        {
+          "topic_id": "context_kv",
+          "topic_name": "上下文与 KV Cache 压缩",
+          "score": 0.3,
+          "level": "low",
+          "reason": "关键词命中：token pruning",
+          "keyword_hits": [
+            "token pruning"
+          ],
+          "priority": 1.6,
+          "ranking_score": 0.48
+        },
+        {
+          "topic_id": "vlm_core",
+          "topic_name": "VLM 与多模态理解",
+          "score": 0.258,
+          "level": "low",
+          "reason": "关键词命中：vision-language model；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "vision-language model"
+          ],
+          "priority": 1.6,
+          "ranking_score": 0.4128
+        },
+        {
+          "topic_id": "ai_exploration",
+          "topic_name": "跨领域 AI 探索",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 0.65,
+          "ranking_score": 0.14235
+        },
+        {
+          "topic_id": "degraded_navigation",
+          "topic_name": "地下退化环境导航",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 0.25,
+          "ranking_score": 0.039
+        },
+        {
+          "topic_id": "gui_agents",
+          "topic_name": "GUI Agent 与计算机操作",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 2.0,
+          "ranking_score": 0.124
+        },
+        {
+          "topic_id": "agent_memory",
+          "topic_name": "长任务压缩与 Agent 记忆",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.0496
+        }
+      ],
+      "best_match": {
+        "topic_id": "vlm_efficiency",
+        "topic_name": "多模态推理效率与视觉 Token 压缩",
+        "score": 0.483,
+        "level": "high",
+        "reason": "关键词命中：visual token pruning、visual token compression；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "visual token pruning",
+          "visual token compression"
+        ],
+        "priority": 1.8,
+        "ranking_score": 0.8694,
+        "llm_reason": "论文直接研究视觉 token 压缩与选择，属于研究方向的核心主题；其免训练、基于跨模态残差的选择机制可与视觉 token 裁剪、选择、合并方法对比；摘要报告了 token 保留比例、prefill/端到端加速和 KV-cache 缩减，符合需要分别记录准确率、延迟、token/KV 规模的要求。但摘要未涉及动态分辨率、多模态缓存管理或 GUI Agent 场景，相关性与这些子方向为中等，需要全文确认其评测是否覆盖质量-效率权衡的受控条件。"
+      },
+      "recommendation_kind": "historical",
+      "summary_status": "llm",
+      "summary_fingerprint": "58d94981eab0494424406c3e10ad97311f4bbafee35f3ddd8109d4eaae2a1843",
+      "chinese_summary": {
+        "problem": "视觉 token 数量大导致 VLM 推理成本高；现有基于相似度的视觉 token 剪枝只利用层内局部的文本-视觉、视觉-视觉相关性，没有考虑整个推理过程中文本逐步吸收视觉信息这一现象。",
+        "method": "作者从几何表示角度提出 Cross Modal Absorption（CMA），量化深层文本 token 通过自注意力吸收视觉信息的程度；据此提出 Cross Modal Residual（CMR），用 Tikhonov 正则化最小二乘把视觉 token 投影到文本子空间，并以重构残差衡量文本无法解释的视觉信息；最终构建免训练压缩方法 SIEVE，结合 CMR 残差、文本注意力相关性和残差空间多样性来选择保留 token。",
+        "innovation": "一是把视觉 token 剪枝的指导信号从层内相似度扩展到跨模态残差，利用文本子空间无法解释的视觉信息作为保留依据；二是提出 CMA 来刻画深层文本吸收视觉内容的现象，并给出可计算的 CMR 指标；三是 SIEVE 无需训练，融合残差、文本注意力相关性和残差空间多样性三类信号进行 token 选择。",
+        "evidence": "作者报告在多种 VLM 架构上验证了 SIEVE 的有效性；在 LLaVA-NeXT-7B 上仅保留 11.1% 视觉 token 时，保持原始平均性能的 97.5%，并报告 3.62 倍 prefill 加速、2.49 倍端到端加速和 6.02 倍 KV-cache 缩减。上述数字均为作者摘要中的报告，尚未经独立验证；摘要未给出具体基准名称、评测配置、延迟测量硬件与批大小等细节。",
+        "limitations": "摘要未说明 CMA/CMR 的计算开销是否计入端到端延迟，Tikhonov 正则化参数如何选取，以及在不同层、不同任务（如 GUI Agent、文档理解）上的泛化性；97.5% 平均性能的具体基准构成和方差未知；加速数据缺少硬件与批大小等测量条件，需阅读全文确认。",
+        "why_relevant": "论文直接研究视觉 token 压缩与选择，属于研究方向的核心主题；其免训练、基于跨模态残差的选择机制可与视觉 token 裁剪、选择、合并方法对比；摘要报告了 token 保留比例、prefill/端到端加速和 KV-cache 缩减，符合需要分别记录准确率、延迟、token/KV 规模的要求。但摘要未涉及动态分辨率、多模态缓存管理或 GUI Agent 场景，相关性与这些子方向为中等，需要全文确认其评测是否覆盖质量-效率权衡的受控条件。"
+      },
+      "first_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2606.14277v1",
+      "source": "arXiv",
+      "title": "One Layer's Trash is Another Layer's Treasure: Adaptive Layer-wise Visual Token Selection in LVLMs",
+      "authors": [
+        "Yongru Chen",
+        "Kai Zhang",
+        "Zeliang Zong",
+        "Yuchen Lu",
+        "Wenming Tan",
+        "Ye Ren",
+        "Jilin Hu"
+      ],
+      "summary": "Large Vision-Language Models (LVLMs) have achieved remarkable success across diverse multimodal tasks, yet their practical deployment remains constrained by the computational burden arising from lengthy visual tokens. While visual token pruning has emerged as a promising solution, existing methods suffer from a fundamental limitation: once tokens are pruned at a specific layer, they become inaccessible to all subsequent layers, leading to premature information loss that can compromise model performance. Through empirical studies, we observe that different layers exhibit distinct visual region focus, indicating a varying optimal token subset across layers. Motivated by this insight, we propose Adaptive Layer-wise Visual Token Selection (ALVTS), a novel framework that breaks away from the conventional static token pruning paradigm. ALVTS incorporates a lightweight token selector to identify and route important tokens for further processing, while allowing less important tokens to skip the layer, thus minimizing computational redundancy. These two streams of tokens are seamlessly reintegrated before being fed into subsequent layers, facilitating adaptive compression across the entire model. Grounded in our importance consistency constrained low-rank approximation, the proposed token selection module closely emulates the full attention mechanism, effectively capturing its essential patterns without requiring model retraining. Extensive experiments on LLaVA-1.5, LLaVA-NeXT, and Qwen2.5-VL validate the effectiveness of our method. With an 89% token compression ratio, ALVTS retains 96.7% of the original model's accuracy, achieving a superior efficiency-accuracy trade-off for LVLM inference.",
+      "published": "2026-06-12T08:58:58Z",
+      "updated": "2026-06-12T08:58:58Z",
+      "paper_url": "http://arxiv.org/abs/2606.14277v1",
+      "pdf_url": "https://arxiv.org/pdf/2606.14277v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "vlm_efficiency",
+      "matches": [
+        {
+          "topic_id": "vlm_efficiency",
+          "topic_name": "多模态推理效率与视觉 Token 压缩",
+          "score": 0.483,
+          "level": "high",
+          "reason": "关键词命中：visual token pruning、visual token selection；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "visual token pruning",
+            "visual token selection"
+          ],
+          "priority": 1.8,
+          "ranking_score": 0.8694,
+          "llm_reason": "论文直接研究视觉 token 选择与逐层自适应压缩，属于视觉 token 裁剪/选择与 VLM 推理加速的核心方向；其层间动态保留 token 的思路与静态剪枝、token 合并形成可对比的方法路线。但摘要只报告 token 压缩率与准确率保留，未报告端到端延迟和整卡显存，与研究方向中强调的实际效率指标存在缺口，需要全文核实效率测量条件。"
+        },
+        {
+          "topic_id": "vlm_core",
+          "topic_name": "VLM 与多模态理解",
+          "score": 0.321,
+          "level": "low",
+          "reason": "关键词命中：vision-language model；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "vision-language model"
+          ],
+          "priority": 1.6,
+          "ranking_score": 0.5136
+        },
+        {
+          "topic_id": "context_kv",
+          "topic_name": "上下文与 KV Cache 压缩",
+          "score": 0.206,
+          "level": "low",
+          "reason": "关键词命中：token pruning",
+          "keyword_hits": [
+            "token pruning"
+          ],
+          "priority": 1.6,
+          "ranking_score": 0.3296
+        },
+        {
+          "topic_id": "ai_exploration",
+          "topic_name": "跨领域 AI 探索",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 0.65,
+          "ranking_score": 0.1014
+        },
+        {
+          "topic_id": "degraded_navigation",
+          "topic_name": "地下退化环境导航",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 0.25,
+          "ranking_score": 0.039
+        },
+        {
+          "topic_id": "gui_agents",
+          "topic_name": "GUI Agent 与计算机操作",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 2.0,
+          "ranking_score": 0.124
+        },
+        {
+          "topic_id": "agent_memory",
+          "topic_name": "长任务压缩与 Agent 记忆",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.0496
+        }
+      ],
+      "best_match": {
+        "topic_id": "vlm_efficiency",
+        "topic_name": "多模态推理效率与视觉 Token 压缩",
+        "score": 0.483,
+        "level": "high",
+        "reason": "关键词命中：visual token pruning、visual token selection；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "visual token pruning",
+          "visual token selection"
+        ],
+        "priority": 1.8,
+        "ranking_score": 0.8694,
+        "llm_reason": "论文直接研究视觉 token 选择与逐层自适应压缩，属于视觉 token 裁剪/选择与 VLM 推理加速的核心方向；其层间动态保留 token 的思路与静态剪枝、token 合并形成可对比的方法路线。但摘要只报告 token 压缩率与准确率保留，未报告端到端延迟和整卡显存，与研究方向中强调的实际效率指标存在缺口，需要全文核实效率测量条件。"
+      },
+      "recommendation_kind": "historical",
+      "summary_status": "llm",
+      "summary_fingerprint": "ddf6ce0e93b199208cbfee85aa9e31b47cd1af205c5da669e38c44663cfea1de",
+      "chinese_summary": {
+        "problem": "现有 LVLM 视觉 token 剪枝方法在某一层剪掉 token 后，后续所有层都无法再访问这些 token，导致信息过早丢失并可能损害模型性能；论文要解决的是如何在层间自适应地选择视觉 token，而不是一次性静态剪枝。",
+        "method": "提出 ALVTS 框架：用轻量 token 选择器在每层识别重要 token 送入该层计算，让不重要 token 跳过该层，并在进入后续层前将两路 token 重新合并，从而实现全模型范围的自适应压缩。选择模块基于重要性一致性约束的低秩近似来模拟完整注意力机制，作者称无需重新训练模型。",
+        "innovation": "一是打破传统静态剪枝范式，允许不同层保留不同的视觉 token 子集，避免被剪 token 永久不可访问；二是用轻量选择器加跳过层计算的双流结构实现逐层自适应压缩；三是通过重要性一致性约束的低秩近似逼近完整注意力，并声称无需重训练即可部署。",
+        "evidence": "作者报告在 LLaVA-1.5、LLaVA-NeXT 和 Qwen2.5-VL 上进行了实验，在 89% token 压缩率下保留原模型 96.7% 的准确率。摘要未给出具体数据集、基线对比、端到端延迟、显存或吞吐测量，也未说明准确率是在哪些任务上平均；上述数字均为作者报告，未经独立验证。",
+        "limitations": "需要阅读全文确认：96.7% 准确率对应的具体任务与基线；是否报告端到端延迟、显存和吞吐，而非仅 token 压缩率；低秩近似的额外开销与选择器成本是否计入效率收益；在 GUI Agent 或多轮多模态缓存场景下是否适用；不同层 token 子集变化对 KV 缓存管理的影响。",
+        "why_relevant": "论文直接研究视觉 token 选择与逐层自适应压缩，属于视觉 token 裁剪/选择与 VLM 推理加速的核心方向；其层间动态保留 token 的思路与静态剪枝、token 合并形成可对比的方法路线。但摘要只报告 token 压缩率与准确率保留，未报告端到端延迟和整卡显存，与研究方向中强调的实际效率指标存在缺口，需要全文核实效率测量条件。"
+      },
+      "first_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2605.18740v5",
@@ -9937,7 +10463,7 @@
         "why_relevant": "论文直接研究视觉 token 压缩与选择，涉及语义区域合并、边界引导分组、文本细节保护和解码器早期层后的 token 剪枝，与视觉 token 裁剪/选择/合并及 VLM 推理优化方向高度一致；但其效率证据主要停留在 token 预算与性能保留，缺少你关注的端到端延迟和显存数据，需要阅读全文核实效率权衡。"
       },
       "first_seen_at": "2026-11-28T08:46:13.585622+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -10065,7 +10591,7 @@
       },
       "first_seen_at": "2026-12-04T01:53:36.988343+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2610.41291v2",
@@ -10556,7 +11082,7 @@
         "llm_reason": "论文直接研究视觉 token 剪枝这一核心方向，并提出选择加补偿的剪枝机制，与视觉 token 选择、压缩及 VLM 推理优化高度相关；其共享重建目标涉及注意力聚合与视觉覆盖，可为 token 选择准则设计提供参考。但摘要未报告端到端延迟、显存和 KV 规模等效率指标，也未说明动态分辨率或 GUI Agent 场景，效率收益需人工复核全文实验表。"
       },
       "recommendation_kind": "recent",
-      "summary_status": "llm",
+      "summary_status": "cache",
       "summary_fingerprint": "a45ad3cbee94fea43001043284795f46f981f3ff1bbe51b7d21c15d01e915e21",
       "chinese_summary": {
         "problem": "视觉 token 剪枝虽能降低多模态大模型预填充计算和 KV-cache 开销，但仅选择紧凑子集未考虑视觉覆盖变化与注意力聚合变化，导致剪枝后信息损失。",
@@ -10567,7 +11093,7 @@
         "why_relevant": "论文直接研究视觉 token 剪枝这一核心方向，并提出选择加补偿的剪枝机制，与视觉 token 选择、压缩及 VLM 推理优化高度相关；其共享重建目标涉及注意力聚合与视觉覆盖，可为 token 选择准则设计提供参考。但摘要未报告端到端延迟、显存和 KV 规模等效率指标，也未说明动态分辨率或 GUI Agent 场景，效率收益需人工复核全文实验表。"
       },
       "first_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -10696,7 +11222,7 @@
       },
       "first_seen_at": "2026-11-28T08:46:13.585622+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2610.33215v1",
@@ -11578,7 +12104,7 @@
         "why_relevant": "论文直接面向视觉语言模型的视觉推理与视觉语言对齐，提出无需区域标注、利用注意力原型进行强化学习信用分配的训练机制，属于可迁移到多模态理解与 GUI Agent 训练的方法类工作；其 token 级视觉证据定位思路也可能用于 GUI 场景中的关键界面区域监督。但论文未涉及视频理解或 GUI 评测，且证据以作者报告的基准提升为主，需人工复核实验严谨性后再决定是否精读。"
       },
       "first_seen_at": "2026-12-01T17:11:40.269018+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -11959,6 +12485,134 @@
         "original_fingerprint": "e5b3c4aba67b331c8f0b2c3a2a2adad4804770f312636ae2444b0d4ef4ae7da6",
         "edits": []
       }
+    },
+    {
+      "id": "2612.05289v1",
+      "source": "arXiv",
+      "title": "Act like Humans: Building Proactive Response Ability of Video Multimodal Large Language Models via Training-free Information Estimation",
+      "authors": [
+        "Bokai Lai",
+        "Yuqi Liu",
+        "Jiahao Zeng",
+        "Qiong Wu",
+        "Jun Peng",
+        "Chao Chang",
+        "Yiyi Zhou"
+      ],
+      "summary": "How to make multimodal large language models (MLLMs) act like humans in online video interaction remains a daunting challenge, primarily due to their lack of proactive response capability. In this paper, we propose a novel and plug-and-play approach for MLLMs, termed Cumulative Information based Active response (CIAct). Motivated by human behaviors, CIAct formulates it as a problem of cumulative information estimation, i.e., allowing the MLLM to respond to questions when it feels that sufficient relevant information has been accumulated. This definition not only allows CIAct to leverage existing lightweight vision-language models to help perceive query-related information, but also avoids the expensive MLLM-based video watching and dedicated SFT tuning. Moreover, CIAct is also equipped with a carefully designed memory replay scheme, helping it to cope with different online QA tasks efficiently, such as backward tracing, real-time perception, and forward active responding. To validate CIAct, we apply it to two representative offline MLLMs and compare it with a set of proactive response models and methods on both online and offline benchmarks. The experimental results not only show that it outperforms existing methods on streaming benchmarks, e.g., +4.04% on OVO-Bench, but also confirm its great benefits for existing offline MLLMs. For instance, CIAct helps LLaVA-OneVision save about 27% of video-watching time on LVBench while obtaining a +1.3% performance gain.",
+      "published": "2026-12-03T09:06:02Z",
+      "updated": "2026-12-03T09:06:02Z",
+      "paper_url": "http://arxiv.org/abs/2612.05289v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05289v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "seed_topic": "vlm_core",
+      "matches": [
+        {
+          "topic_id": "vlm_core",
+          "topic_name": "VLM 与多模态理解",
+          "score": 0.504,
+          "level": "high",
+          "reason": "关键词命中：vision-language model、multimodal large language model；arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": [
+            "vision-language model",
+            "multimodal large language model"
+          ],
+          "priority": 1.6,
+          "ranking_score": 0.8064,
+          "llm_reason": "论文研究视频多模态大模型的在线流式理解与主动响应，涉及视频语言模型、视觉信息累积判断和免训练可插拔机制，与视频理解及多模态推理方向直接相关；其“何时响应”的触发机制也可能迁移到 GUI Agent 的在线感知与决策时机，但论文场景是视频问答而非 GUI，迁移性需人工评估。"
+        },
+        {
+          "topic_id": "ai_exploration",
+          "topic_name": "跨领域 AI 探索",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": [],
+          "priority": 0.65,
+          "ranking_score": 0.14235
+        },
+        {
+          "topic_id": "vlm_efficiency",
+          "topic_name": "多模态推理效率与视觉 Token 压缩",
+          "score": 0.177,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 1.8,
+          "ranking_score": 0.3186
+        },
+        {
+          "topic_id": "gui_agents",
+          "topic_name": "GUI Agent 与计算机操作",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": [],
+          "priority": 2.0,
+          "ranking_score": 0.25
+        },
+        {
+          "topic_id": "degraded_navigation",
+          "topic_name": "地下退化环境导航",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 0.25,
+          "ranking_score": 0.03125
+        },
+        {
+          "topic_id": "agent_memory",
+          "topic_name": "长任务压缩与 Agent 记忆",
+          "score": 0.115,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.184
+        },
+        {
+          "topic_id": "context_kv",
+          "topic_name": "上下文与 KV Cache 压缩",
+          "score": 0.083,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.1328
+        }
+      ],
+      "best_match": {
+        "topic_id": "vlm_core",
+        "topic_name": "VLM 与多模态理解",
+        "score": 0.504,
+        "level": "high",
+        "reason": "关键词命中：vision-language model、multimodal large language model；arXiv 分类重合：cs.AI、cs.CV",
+        "keyword_hits": [
+          "vision-language model",
+          "multimodal large language model"
+        ],
+        "priority": 1.6,
+        "ranking_score": 0.8064,
+        "llm_reason": "论文研究视频多模态大模型的在线流式理解与主动响应，涉及视频语言模型、视觉信息累积判断和免训练可插拔机制，与视频理解及多模态推理方向直接相关；其“何时响应”的触发机制也可能迁移到 GUI Agent 的在线感知与决策时机，但论文场景是视频问答而非 GUI，迁移性需人工评估。"
+      },
+      "recommendation_kind": "recent",
+      "summary_status": "llm",
+      "summary_fingerprint": "e709ec46488942ac7e61450553a3f1bcae02ecd1557d49e1d3eb2309307f9684",
+      "chinese_summary": {
+        "problem": "在线视频交互中，多模态大模型（MLLM）缺少主动响应能力：它无法像人一样判断何时已经积累了足够的相关信息来回答问题，因此难以在流式视频中及时、按需地响应。",
+        "method": "作者提出免训练、可插拔的 CIAct，把主动响应建模为累积信息估计：借助现有轻量视觉语言模型感知与查询相关的信息，当累积信息足够时触发 MLLM 回答，从而避免昂贵的 MLLM 全程看视频和专门的 SFT 调优；同时设计记忆回放机制，以支持回溯、实时感知和前向主动响应等不同在线问答任务。",
+        "innovation": "将主动响应转化为累积信息估计问题，并用轻量 VLM 做信息感知，避免依赖 MLLM 全程观看视频和专门微调；方法免训练、可插拔，可套用到现有离线 MLLM；配合记忆回放机制覆盖回溯、实时与前向主动响应等多类在线问答场景。",
+        "evidence": "作者报告在在线与离线基准上对比多种主动响应模型和方法：在流式基准 OVO-Bench 上提升 4.04%；在 LVBench 上使 LLaVA-OneVision 节省约 27% 的视频观看时间，同时性能提升 1.3%。这些均为作者报告结果，摘要未给出评测细节、基线设置或统计显著性，需阅读全文核验。",
+        "limitations": "摘要未说明轻量 VLM 的信息估计在复杂或歧义查询下的可靠性，也未给出记忆回放的开销与延迟测量；27% 为视频观看时间节省，并非端到端延迟或吞吐收益；免训练方案在不同 MLLM 与任务上的泛化性、触发时机的误判率需全文确认。",
+        "why_relevant": "论文研究视频多模态大模型的在线流式理解与主动响应，涉及视频语言模型、视觉信息累积判断和免训练可插拔机制，与视频理解及多模态推理方向直接相关；其“何时响应”的触发机制也可能迁移到 GUI Agent 的在线感知与决策时机，但论文场景是视频问答而非 GUI，迁移性需人工评估。"
+      },
+      "first_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2611.10552v2",
@@ -12584,8 +13238,8 @@
         "why_relevant": "论文直接研究 KV Cache 淘汰这一核心方向，且将淘汰准则从注意力权重扩展到输出感知的 value 与投影交互，并做跨头全局选择，与 KV cache eviction、长上下文推理高度契合；但其证据集中在任务质量保持，缺少端到端延迟与内存测量，与研究方向中“优先有实际端到端延迟或内存证据”的要求存在差距，需人工复核系统开销部分。"
       },
       "first_seen_at": "2026-11-14T07:29:06.594779+00:00",
-      "last_seen_at": "2026-11-25T09:42:06.845672+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2305.17118v2",
@@ -12836,7 +13490,7 @@
       },
       "first_seen_at": "2026-11-28T08:46:13.585622+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.41696v1",
@@ -15054,7 +15708,7 @@
         "why_relevant": "论文直接针对 GUI grounding（截图+指令到点击位置）的推理效率与服务成本，属于研究方向中 grounding 静态定位评测与推理效率的核心议题；其位置保持与可缓存设计对 computer-use agent 的实际部署成本有潜在价值。但评测仅限 ScreenSpot 静态定位基准，未涉及完整交互任务、动作规划、跨步记忆、错误恢复或跨应用泛化，因此与完整 GUI Agent 操作任务仅为部分相关，需人工复核其在实际 agent 流程中的效果。"
       },
       "first_seen_at": "2026-12-02T22:34:14.039442+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -15699,7 +16353,7 @@
       },
       "first_seen_at": "2026-12-04T01:53:36.988343+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2609.24894v2",
@@ -16202,7 +16856,7 @@
         "why_relevant": "论文直接针对长上下文预填充中稀疏注意力索引器的打分计算与分数矩阵显存竞争问题，属于稀疏注意力与长上下文推理方向，并给出端到端 TTFT 证据；其按层头数分配与流式 top-k 融合可与 KV cache 淘汰/稀疏选择机制结合。但需注意其压缩对象是索引器打分计算与分数矩阵，而非 KV cache 本身的淘汰或量化，节省比例不能与 KV cache 压缩混用；与 prompt/context 压缩和 VLM 场景无直接关系。"
       },
       "first_seen_at": "2026-12-02T22:34:14.039442+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -17236,6 +17890,134 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.06109v1",
+      "source": "arXiv",
+      "title": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs",
+      "authors": [
+        "Sihang Zhao",
+        "Chengjie Jiang",
+        "Jing Li",
+        "Yunqi Zhou",
+        "Jiafeng Yan",
+        "Jonathan Li"
+      ],
+      "summary": "Processing ultra-high-resolution remote sensing images with multimodal large language models incurs substantial computational overhead due to long visual token sequences. Existing pruning methods typically remove visual tokens after the vision encoder, reducing the cost of downstream reasoning while leaving the visual encoding stage intact. Pruning at an intermediate vision encoder layer could further reduce this cost, but removing tokens at this stage may disrupt subsequent feature interactions. To investigate this issue, we conduct a layer-wise group-removal analysis and make three observations: (1) text-vision relevance alone can overlook visual groups whose removal substantially affects subsequent feature encoding; (2) these removal-sensitive groups often correspond to task-relevant visual regions; and (3) their relative removal sensitivity is consistent across layers. Motivated by these findings, we propose RSPrune, a training-free method for removal-sensitivity-guided visual token pruning at an intermediate ViT layer. RSPrune simulates group removal to estimate query-conditioned removal sensitivity, which guides token selection. We further formulate fixed-budget selection as a spatially constrained evidence coverage problem that jointly preserves semantic relevance and removal-sensitive contextual information. Compared with unpruned Qwen3-VL-8B, RSPrune improves average accuracy across three datasets from 41.6% to 47.1%. On XLRS-Bench, it prunes 80% of visual tokens, achieving a 6.43x inference speedup and reducing FLOPs by 55.8% relative to the same baseline.",
+      "published": "2026-12-03T17:24:48Z",
+      "updated": "2026-12-03T17:24:48Z",
+      "paper_url": "http://arxiv.org/abs/2612.06109v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06109v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "vlm_core",
+      "matches": [
+        {
+          "topic_id": "vlm_efficiency",
+          "topic_name": "多模态推理效率与视觉 Token 压缩",
+          "score": 0.408,
+          "level": "high",
+          "reason": "关键词命中：visual token pruning；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "visual token pruning"
+          ],
+          "priority": 1.8,
+          "ranking_score": 0.7344,
+          "llm_reason": "论文直接研究视觉 token 剪枝与压缩，且把剪枝位置放在 ViT 中间层以同时降低视觉编码和下游推理成本，与“视觉 token 裁剪/选择、VLM 推理优化”高度对应；其移除敏感度引导的选择机制和固定预算证据覆盖建模，可为 token 选择策略设计提供参考。但场景限定于超高清遥感 MLLM，摘要未报告显存、KV 规模和端到端延迟测量细节，与通用多模态推理及 GUI Agent 场景存在差距，效率收益需按实际测量复核。"
+        },
+        {
+          "topic_id": "vlm_core",
+          "topic_name": "VLM 与多模态理解",
+          "score": 0.371,
+          "level": "low",
+          "reason": "关键词命中：multimodal large language model；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "multimodal large language model"
+          ],
+          "priority": 1.6,
+          "ranking_score": 0.5936
+        },
+        {
+          "topic_id": "context_kv",
+          "topic_name": "上下文与 KV Cache 压缩",
+          "score": 0.175,
+          "level": "low",
+          "reason": "关键词命中：token pruning",
+          "keyword_hits": [
+            "token pruning"
+          ],
+          "priority": 1.6,
+          "ranking_score": 0.28
+        },
+        {
+          "topic_id": "ai_exploration",
+          "topic_name": "跨领域 AI 探索",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 0.65,
+          "ranking_score": 0.1014
+        },
+        {
+          "topic_id": "degraded_navigation",
+          "topic_name": "地下退化环境导航",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 0.25,
+          "ranking_score": 0.039
+        },
+        {
+          "topic_id": "gui_agents",
+          "topic_name": "GUI Agent 与计算机操作",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 2.0,
+          "ranking_score": 0.124
+        },
+        {
+          "topic_id": "agent_memory",
+          "topic_name": "长任务压缩与 Agent 记忆",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.0496
+        }
+      ],
+      "best_match": {
+        "topic_id": "vlm_efficiency",
+        "topic_name": "多模态推理效率与视觉 Token 压缩",
+        "score": 0.408,
+        "level": "high",
+        "reason": "关键词命中：visual token pruning；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "visual token pruning"
+        ],
+        "priority": 1.8,
+        "ranking_score": 0.7344,
+        "llm_reason": "论文直接研究视觉 token 剪枝与压缩，且把剪枝位置放在 ViT 中间层以同时降低视觉编码和下游推理成本，与“视觉 token 裁剪/选择、VLM 推理优化”高度对应；其移除敏感度引导的选择机制和固定预算证据覆盖建模，可为 token 选择策略设计提供参考。但场景限定于超高清遥感 MLLM，摘要未报告显存、KV 规模和端到端延迟测量细节，与通用多模态推理及 GUI Agent 场景存在差距，效率收益需按实际测量复核。"
+      },
+      "recommendation_kind": "recent",
+      "summary_status": "llm",
+      "summary_fingerprint": "6d496a388c819179a48986b229bc067f1d03a44a9d2d06af5ce1fc2f7b3f37f2",
+      "chinese_summary": {
+        "problem": "超高清遥感图像输入多模态大模型时视觉 token 序列过长，带来显著计算开销；现有剪枝多在视觉编码器之后进行，无法降低视觉编码阶段本身的成本，而在 ViT 中间层剪枝又可能破坏后续特征交互。",
+        "method": "作者先做逐层分组移除分析，发现仅依赖文本-视觉相关性会忽略对后续编码影响大的视觉组，这些移除敏感组常对应任务相关区域且跨层相对敏感度一致。据此提出免训练 RSPrune：在 ViT 中间层模拟分组移除，估计以查询为条件的移除敏感度来指导 token 选择，并把固定预算选择建模为空间约束的证据覆盖问题，同时保留语义相关性与移除敏感上下文。",
+        "innovation": "将视觉 token 剪枝提前到 ViT 中间层，以降低视觉编码阶段开销；用模拟分组移除得到的查询条件移除敏感度补充纯相关性打分；把固定预算 token 选择形式化为空间约束的证据覆盖问题，联合保留语义相关和移除敏感上下文，且方法免训练。",
+        "evidence": "作者报告：相比未剪枝 Qwen3-VL-8B，RSPrune 在三个数据集上的平均准确率从 41.6% 提升到 47.1%；在 XLRS-Bench 上剪除 80% 视觉 token，相对同一基线取得 6.43 倍推理加速并将 FLOPs 降低 55.8%。上述均为作者报告，摘要未给出数据集名称、评测协议、延迟测量方式、显存或 KV 规模数据，尚无独立验证。",
+        "limitations": "需阅读全文确认：逐层分组移除分析的具体设置与可复现性；三个数据集和 XLRS-Bench 的任务类型、样本规模及基线配置；6.43 倍加速的端到端测量条件（硬件、batch、分辨率、是否含预处理）；准确率提升是否来自剪枝本身而非提示或评测差异；方法对 ViT 架构和中间层位置的敏感性；是否报告显存与 KV 规模；遥感场景结论能否迁移到通用 VLM/GUI Agent。",
+        "why_relevant": "论文直接研究视觉 token 剪枝与压缩，且把剪枝位置放在 ViT 中间层以同时降低视觉编码和下游推理成本，与“视觉 token 裁剪/选择、VLM 推理优化”高度对应；其移除敏感度引导的选择机制和固定预算证据覆盖建模，可为 token 选择策略设计提供参考。但场景限定于超高清遥感 MLLM，摘要未报告显存、KV 规模和端到端延迟测量细节，与通用多模态推理及 GUI Agent 场景存在差距，效率收益需按实际测量复核。"
+      },
+      "first_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2611.28256v2",
       "source": "arXiv",
       "title": "FlowPAC: Flow-Guided Visual Pruning and Action Caching for Efficient VLA Inference",
@@ -17357,7 +18139,7 @@
         "why_relevant": "关键词命中：visual token pruning；arXiv 分类重合：cs.CV"
       },
       "first_seen_at": "2026-11-24T10:46:27.146186+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -17769,7 +18551,7 @@
         "why_relevant": "论文聚焦长时程 Agent 任务中的轨迹级与步骤级分析，涉及对执行轨迹的建模与评估，与长任务轨迹压缩、上下文管理和状态维护的研究场景有交集；其安全评估模型可能为压缩后轨迹是否保留关键风险事实提供检测思路。但论文核心是安全对齐与攻击评估，并非历史摘要压缩、记忆巩固或上下文预算管理，也未直接研究压缩对任务成功率、恢复能力或推理成本的影响，因此属于场景相关而非方法直接相关，需要人工复核其轨迹表示与评估粒度是否可迁移。"
       },
       "first_seen_at": "2026-12-01T17:11:40.269018+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -18917,7 +19699,7 @@
       },
       "first_seen_at": "2026-11-19T08:34:08.174012+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.14469v1",
@@ -20943,7 +21725,7 @@
       },
       "first_seen_at": "2026-11-29T08:30:44.789364+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.16107v1",
@@ -21193,7 +21975,7 @@
       },
       "first_seen_at": "2026-11-05T07:49:08.934658+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2607.20981v2",
@@ -21309,7 +22091,7 @@
         "llm_reason": "论文直接涉及 VLM/MLLM 的视觉 token 压缩、视频 token 管理与多模态推理基准（MMMU-Pro、MathVista、ScienceQA）上的评测，与视觉语言模型和多模态理解方向相关；其关于压缩改变 MoE 路由、进而可能影响下游行为的分析，对设计可迁移到 GUI Agent 的轻量化 VLM 训练与评测有参考价值。但论文核心是效率与部署的综述及路由诊断，不提出新的视觉推理或视觉语言对齐方法，TRC 的负结果也提示路由指标不能替代任务准确率，因此属于中等相关，需人工复核其效率结论是否可迁移到 GUI 场景。"
       },
       "recommendation_kind": "historical",
-      "summary_status": "llm",
+      "summary_status": "cache",
       "summary_fingerprint": "9eb1eef230af4d8314db4f3e9bf6532e2c73089d11ee3aee03308a7565f95b95",
       "chinese_summary": {
         "problem": "多模态边缘部署中，视觉 token 压缩、MoE 路由、量化与 KV-cache 优化通常被独立研究，缺少对跨阶段相互影响（例如压缩如何改变专家路由、路由变化是否影响答案正确性）的系统梳理与实证检验。",
@@ -21320,7 +22102,7 @@
         "why_relevant": "论文直接涉及 VLM/MLLM 的视觉 token 压缩、视频 token 管理与多模态推理基准（MMMU-Pro、MathVista、ScienceQA）上的评测，与视觉语言模型和多模态理解方向相关；其关于压缩改变 MoE 路由、进而可能影响下游行为的分析，对设计可迁移到 GUI Agent 的轻量化 VLM 训练与评测有参考价值。但论文核心是效率与部署的综述及路由诊断，不提出新的视觉推理或视觉语言对齐方法，TRC 的负结果也提示路由指标不能替代任务准确率，因此属于中等相关，需人工复核其效率结论是否可迁移到 GUI 场景。"
       },
       "first_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -21727,7 +22509,7 @@
       },
       "first_seen_at": "2026-11-30T09:40:05.468615+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.02447v1",
@@ -21989,7 +22771,7 @@
         "why_relevant": "论文直接涉及长时程任务中的记忆管理与历史压缩，并提出针对压缩导致 KV cache 不一致的推理基础设施，与长任务压缩和 Agent 记忆方向高度相关；其双系统架构中 System 2 承担持久任务意识与记忆管理，可为长任务状态维护和上下文管理提供参考。但场景为 AAA 游戏而非 GUI/Web/计算机操作 Agent，且摘要未量化压缩是否丢失任务关键事实及其对成功率与推理成本的影响，需人工复核其记忆与压缩机制的可迁移性。"
       },
       "first_seen_at": "2026-12-01T17:11:40.269018+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -22242,7 +23024,7 @@
       },
       "first_seen_at": "2026-12-04T01:53:36.988343+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.39147v1",
@@ -22362,7 +23144,7 @@
       },
       "first_seen_at": "2026-12-01T17:11:40.269018+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.34813v1",
@@ -23860,7 +24642,7 @@
         "llm_reason": "论文直接针对视觉 token 数量大导致的 VLM 推理成本问题，属于视觉 token 选择与计算分配方向，并报告了 token 规模、预填充 FLOPs 与预填充加速等效率指标，与多模态推理效率研究高度相关；但其引导信号依赖人类注视轨迹，与纯视觉 token 裁剪、合并或动态分辨率方法不同，且效率证据集中在预填充阶段，端到端延迟与显存需人工复核。"
       },
       "recommendation_kind": "historical",
-      "summary_status": "llm",
+      "summary_status": "cache",
       "summary_fingerprint": "93e5adb109bc3c3e9cbac0198e5a3a571ae5e83b6d4377a4e84e5cccc44f1c44",
       "chinese_summary": {
         "problem": "视觉语言模型因视觉 token 数量大而推理成本高，现有 token 剪枝、稀疏注意力或额外控制模块往往带来精度与效率的权衡；论文试图在不训练模型的前提下，利用人类注视信号把计算集中到与问题相关的区域，以降低视觉 token 与预填充开销。",
@@ -23871,7 +24653,132 @@
         "why_relevant": "论文直接针对视觉 token 数量大导致的 VLM 推理成本问题，属于视觉 token 选择与计算分配方向，并报告了 token 规模、预填充 FLOPs 与预填充加速等效率指标，与多模态推理效率研究高度相关；但其引导信号依赖人类注视轨迹，与纯视觉 token 裁剪、合并或动态分辨率方法不同，且效率证据集中在预填充阶段，端到端延迟与显存需人工复核。"
       },
       "first_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.06293v1",
+      "source": "arXiv",
+      "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+      "authors": [
+        "Saman Motamed",
+        "Minghao Chen",
+        "Luc Van Gool",
+        "Iro Laina"
+      ],
+      "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the objects, with everything else blanked out. Is that enough for a video language model (VLM), and if not, what else does it need to see? To address this question, we analyze object-centric reasoning in VLMs, tracing which visual tokens carry information about individual objects. For this analysis, we build two synthetic video benchmarks with training splits and exact per-object masks, one on physical plausibility, and one on causes, counterfactuals and counts. We train two state-of-the-art VLMs, Qwen3-VL-8B and InternVL3.5-8B, on the training splits of both benchmarks with a single recipe, varying only which visual tokens they see. We find that object tokens alone fall short of the full-token counterparts, but adding the halo of tokens around each object closes the gap. Our analysis shows that the vision encoder places object information in surrounding tokens, selected by position rather than image content, through their direct attention to the object. Building on these findings, we propose HaloTok, a token pruning method that uses a small trained head to predict object locations, keeps those tokens with their halo, and drops all other patches before the vision encoder. Across both synthetic benchmarks and real videos from Perception Test, HaloTok performs comparably to the full-token models for both VLMs, with no significant loss in any setting, using about half the tokens and up to twice the training speed.",
+      "published": "2026-12-03T18:56:49Z",
+      "updated": "2026-12-03T18:56:49Z",
+      "paper_url": "http://arxiv.org/abs/2612.06293v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06293v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "seed_topic": "vlm_core",
+      "matches": [
+        {
+          "topic_id": "vlm_core",
+          "topic_name": "VLM 与多模态理解",
+          "score": 0.429,
+          "level": "medium",
+          "reason": "关键词命中：video language model；arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": [
+            "video language model"
+          ],
+          "priority": 1.6,
+          "ranking_score": 0.6864,
+          "llm_reason": "论文研究视频语言模型中的视觉 token 选择与物体中心视觉推理，直接关联视觉语言模型、视频理解和多模态推理；其“哪些视觉 token 承载物体信息”的分析与 token 剪枝机制，可能迁移到 GUI Agent 中界面元素定位与高效视觉编码的场景。但论文场景为合成视频与自然视频问答，并非 GUI 或屏幕理解，且方法依赖物体掩码或定位头，迁移到 GUI 需人工复核。"
+        },
+        {
+          "topic_id": "context_kv",
+          "topic_name": "上下文与 KV Cache 压缩",
+          "score": 0.258,
+          "level": "low",
+          "reason": "关键词命中：token pruning；arXiv 分类重合：cs.AI",
+          "keyword_hits": [
+            "token pruning"
+          ],
+          "priority": 1.6,
+          "ranking_score": 0.4128
+        },
+        {
+          "topic_id": "ai_exploration",
+          "topic_name": "跨领域 AI 探索",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": [],
+          "priority": 0.65,
+          "ranking_score": 0.2028
+        },
+        {
+          "topic_id": "vlm_efficiency",
+          "topic_name": "多模态推理效率与视觉 Token 压缩",
+          "score": 0.271,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 1.8,
+          "ranking_score": 0.4878
+        },
+        {
+          "topic_id": "degraded_navigation",
+          "topic_name": "地下退化环境导航",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 0.25,
+          "ranking_score": 0.039
+        },
+        {
+          "topic_id": "gui_agents",
+          "topic_name": "GUI Agent 与计算机操作",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": [],
+          "priority": 2.0,
+          "ranking_score": 0.25
+        },
+        {
+          "topic_id": "agent_memory",
+          "topic_name": "长任务压缩与 Agent 记忆",
+          "score": 0.083,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.1328
+        }
+      ],
+      "best_match": {
+        "topic_id": "vlm_core",
+        "topic_name": "VLM 与多模态理解",
+        "score": 0.429,
+        "level": "medium",
+        "reason": "关键词命中：video language model；arXiv 分类重合：cs.AI、cs.CV",
+        "keyword_hits": [
+          "video language model"
+        ],
+        "priority": 1.6,
+        "ranking_score": 0.6864,
+        "llm_reason": "论文研究视频语言模型中的视觉 token 选择与物体中心视觉推理，直接关联视觉语言模型、视频理解和多模态推理；其“哪些视觉 token 承载物体信息”的分析与 token 剪枝机制，可能迁移到 GUI Agent 中界面元素定位与高效视觉编码的场景。但论文场景为合成视频与自然视频问答，并非 GUI 或屏幕理解，且方法依赖物体掩码或定位头，迁移到 GUI 需人工复核。"
+      },
+      "recommendation_kind": "recent",
+      "summary_status": "llm",
+      "summary_fingerprint": "cc5e816d1771c58b61b84fffcd32b2e37d7d90e8ec6c5810a19ffe023b69a2b2",
+      "chinese_summary": {
+        "problem": "论文要回答：视频语言模型做以物体为中心的视频问答时，是否只需看到物体本身即可；若不够，还需要看到哪些视觉 token，以及这些 token 如何承载物体信息。",
+        "method": "作者构建两个带训练集和逐物体精确掩码的合成视频基准（物理合理性；原因、反事实与计数），用同一配方训练 Qwen3-VL-8B 与 InternVL3.5-8B，仅改变模型可见的视觉 token，比较纯物体 token 与物体加周边 halo token 的效果；并据此提出 HaloTok：用小型训练头预测物体位置，在视觉编码器前保留物体及其 halo 对应 patch、丢弃其余 patch。",
+        "innovation": "一是通过受控的 token 可见性实验，把“物体信息是否在物体 token 中”转化为可测量问题；二是发现视觉编码器将物体信息放在按位置而非图像内容选出的周边 token 中，这些 token 通过直接注意力指向物体；三是提出在视觉编码器前做物体加 halo 的 token 剪枝方法 HaloTok。",
+        "evidence": "作者报告：仅保留物体 token 时性能低于全 token，加入物体周围 halo 后差距消失；在两个合成基准和 Perception Test 真实视频上，HaloTok 对两个 VLM 的表现与全 token 模型相当，作者称各设置均无显著损失，使用约一半 token，训练速度最高提升至两倍。上述均为作者报告，摘要未给出具体指标数值、方差或统计检验细节，尚需独立验证。",
+        "limitations": "摘要未说明合成基准的规模、任务难度和与真实视频的分布差距；未给出各基准的具体准确率、显著性检验和剪枝率与精度之间的权衡曲线；HaloTok 依赖训练好的物体定位头，其在开放场景、遮挡、小物体或 GUI 截图上的泛化性需阅读全文确认；训练速度提升的测量条件与硬件配置也未交代。",
+        "why_relevant": "论文研究视频语言模型中的视觉 token 选择与物体中心视觉推理，直接关联视觉语言模型、视频理解和多模态推理；其“哪些视觉 token 承载物体信息”的分析与 token 剪枝机制，可能迁移到 GUI Agent 中界面元素定位与高效视觉编码的场景。但论文场景为合成视频与自然视频问答，并非 GUI 或屏幕理解，且方法依赖物体掩码或定位头，迁移到 GUI 需人工复核。"
+      },
+      "first_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -24001,7 +24908,7 @@
       },
       "first_seen_at": "2026-12-04T01:53:36.988343+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2511.11440v4",
@@ -24629,6 +25536,132 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.06007v1",
+      "source": "arXiv",
+      "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
+      "authors": [
+        "Lin Sha",
+        "Qinghai Miao",
+        "Min Huang",
+        "Wei Ji",
+        "Chaoyang Zhao",
+        "Haiyun Guo",
+        "Jinqiao Wang"
+      ],
+      "summary": "High-resolution images and multi-view, multi-frame observations impose substantial inference costs on vision-language-action models for autonomous driving. Reducing these costs through visual token compression requires preserving planning-relevant information about traffic participants and drivable space, which involves two coupled decisions: how to select representative tokens and how to assign and aggregate source patches around them. To address this challenge, we introduce DriveZip, a geometry- and semantics-guided compression framework that operates within the vision transformer to reduce computation in subsequent visual blocks and the language model. For representative selection, DriveZip combines predicted actor and road support with visual diversity to prioritize driving-relevant regions while maintaining visual coverage. To construct informative representations around the selected tokens, it complements image-plane proximity with predicted relative depth for patch grouping and learns aggregation weights under the trajectory planning objective. At 10% post-compression token retention, DriveZip achieves the lowest average collision rates among the evaluated compression methods on both nuScenes planners. On NAVSIM, it achieves a Predictive Driver Model Score of 87.55, exceeding the strongest compression baseline by 3.28 points and retaining 95.2% of the uncompressed planner's score. On the evaluated NeuroNCAP rollouts, DriveZip obtains mean and macro scores of 2.22 and 2.07, compared with 2.14 and 2.02 for the uncompressed planner. Alongside these planning results, DriveZip delivers end-to-end speedups of $1.32$--$1.64\\times$ across four inference configurations, including $1.40\\times$ under SGLang compared with $1.18\\times$ for the fastest compression baseline.",
+      "published": "2026-12-03T16:20:39Z",
+      "updated": "2026-12-03T16:20:39Z",
+      "paper_url": "http://arxiv.org/abs/2612.06007v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06007v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "seed_topic": "vlm_efficiency",
+      "matches": [
+        {
+          "topic_id": "vlm_efficiency",
+          "topic_name": "多模态推理效率与视觉 Token 压缩",
+          "score": 0.377,
+          "level": "high",
+          "reason": "关键词命中：visual token compression；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "visual token compression"
+          ],
+          "priority": 1.8,
+          "ranking_score": 0.6786,
+          "llm_reason": "论文直接研究视觉 token 选择与合并，并报告端到端加速，与视觉 token 压缩和 VLM 推理优化方向高度一致；其几何/语义引导选择与深度辅助 patch 分组可迁移到通用多模态 token 压缩。但场景限于自动驾驶 VLA，评价以规划指标为主，与 GUI Agent 或通用 VLM 任务存在差距；且摘要缺少显存与 token/KV 规模数据，需人工复核效率测量条件是否与你的记录口径一致。"
+        },
+        {
+          "topic_id": "vlm_core",
+          "topic_name": "VLM 与多模态理解",
+          "score": 0.292,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.4672
+        },
+        {
+          "topic_id": "ai_exploration",
+          "topic_name": "跨领域 AI 探索",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": [],
+          "priority": 0.65,
+          "ranking_score": 0.14235
+        },
+        {
+          "topic_id": "context_kv",
+          "topic_name": "上下文与 KV Cache 压缩",
+          "score": 0.177,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.2832
+        },
+        {
+          "topic_id": "degraded_navigation",
+          "topic_name": "地下退化环境导航",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 0.25,
+          "ranking_score": 0.039
+        },
+        {
+          "topic_id": "agent_memory",
+          "topic_name": "长任务压缩与 Agent 记忆",
+          "score": 0.146,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.2336
+        },
+        {
+          "topic_id": "gui_agents",
+          "topic_name": "GUI Agent 与计算机操作",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": [],
+          "priority": 2.0,
+          "ranking_score": 0.25
+        }
+      ],
+      "best_match": {
+        "topic_id": "vlm_efficiency",
+        "topic_name": "多模态推理效率与视觉 Token 压缩",
+        "score": 0.377,
+        "level": "high",
+        "reason": "关键词命中：visual token compression；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "visual token compression"
+        ],
+        "priority": 1.8,
+        "ranking_score": 0.6786,
+        "llm_reason": "论文直接研究视觉 token 选择与合并，并报告端到端加速，与视觉 token 压缩和 VLM 推理优化方向高度一致；其几何/语义引导选择与深度辅助 patch 分组可迁移到通用多模态 token 压缩。但场景限于自动驾驶 VLA，评价以规划指标为主，与 GUI Agent 或通用 VLM 任务存在差距；且摘要缺少显存与 token/KV 规模数据，需人工复核效率测量条件是否与你的记录口径一致。"
+      },
+      "recommendation_kind": "recent",
+      "summary_status": "llm",
+      "summary_fingerprint": "c3c7919c1fe335609715cd4247e92a0e5f41fbf2d599e1763468037b30d03492",
+      "chinese_summary": {
+        "problem": "论文针对自动驾驶场景下视觉-语言-动作模型因高分辨率、多视角、多帧输入导致推理成本过高的问题，研究如何在视觉 token 压缩中保留与规划相关的交通参与者和可行驶区域信息。",
+        "method": "DriveZip 在 ViT 内部进行几何与语义引导的压缩：选择阶段结合预测的 actor/道路支撑区域与视觉多样性来挑选代表性 token；聚合阶段用图像平面邻近性与预测相对深度进行 patch 分组，并在轨迹规划目标下学习聚合权重，从而减少后续视觉块与语言模型的计算。",
+        "innovation": "将驾驶场景的几何（相对深度）与语义（actor、道路支撑）先验同时引入 token 选择与 patch 聚合两个耦合决策，并让聚合权重在规划目标下学习，而非仅依赖视觉相似性或注意力分数。",
+        "evidence": "作者报告：在 10% token 保留率下，nuScenes 两个 planner 上平均碰撞率最低；NAVSIM 上 PDMS 为 87.55，比最强压缩基线高 3.28 分，保留未压缩 planner 95.2% 的分数；NeuroNCAP 平均/宏分数 2.22/2.07，未压缩为 2.14/2.02；四种推理配置端到端加速 1.32–1.64 倍，SGLang 下 1.40 倍而最快压缩基线为 1.18 倍。以上均为作者报告，未见独立验证；摘要未给出延迟绝对值、显存占用及压缩后 token/KV 规模细节。",
+        "limitations": "摘要未说明压缩模块自身的额外开销、显存占用和绝对延迟；未报告不同保留率下的完整质量-效率曲线；规划指标依赖特定仿真器与 planner 配置，跨模型、跨分辨率泛化性需读全文确认；深度与 actor/道路预测的误差对压缩的影响未量化。",
+        "why_relevant": "论文直接研究视觉 token 选择与合并，并报告端到端加速，与视觉 token 压缩和 VLM 推理优化方向高度一致；其几何/语义引导选择与深度辅助 patch 分组可迁移到通用多模态 token 压缩。但场景限于自动驾驶 VLA，评价以规划指标为主，与 GUI Agent 或通用 VLM 任务存在差距；且摘要缺少显存与 token/KV 规模数据，需人工复核效率测量条件是否与你的记录口径一致。"
+      },
+      "first_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2612.00844v1",
       "source": "arXiv",
       "title": "StandIn: Restoring Position and Attention Mass in Training-Free Visual Token Pruning",
@@ -24749,7 +25782,7 @@
         "why_relevant": "直接针对视觉 token 剪枝这一核心方向，且关注剪枝后注意力分布与位置信息丢失的问题，属于视觉 token 选择/压缩的机制改进；报告了准确率保留率与加速比，并控制模型与 token 预算做对比，符合质量与效率权衡的关注点；其位置恢复与注意力质量补偿思路可迁移到多模态缓存与 VLM 推理优化。但摘要未报告端到端延迟细节、KV 规模与整卡显存，效率证据需全文核实。"
       },
       "first_seen_at": "2026-12-02T22:34:14.039442+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -25012,6 +26045,132 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2611.23881v2",
+      "source": "arXiv",
+      "title": "NullTok: empirical-null token selection for training-free long video understanding",
+      "authors": [
+        "Zhang Ziyue",
+        "Junwei Jian",
+        "Baiyang Song",
+        "Yunshan Zhong",
+        "Jun Peng",
+        "Yiyi Zhou",
+        "Rongrong Ji"
+      ],
+      "summary": "Long video understanding remains a daunting challenge for existing multimodal large language models (MLLMs), mainly due to the large number of visual tokens accumulated in long videos. Currently, frame selection and token selection are two main paradigms for addressing this issue, both aiming to select relevant visual information to form a compact input for MLLMs. A natural approach combines these two paradigms by selecting frames before pruning tokens, but noisy frame-level relevance estimates can cause irreversible evidence loss. In this paper, we study this problem from the perspective of assessing the spatiotemporal distribution of query-specific evidence and propose a novel and training-free approach termed NULLTOK. For every patch across all frames, we construct an empirical-null distribution from 64 group-matched irrelevant control queries, capturing the scores expected in the absence of target-specific evidence. Target affinities are calibrated against these same-position references into right-tail Monte Carlo p-values, which are discrete super-uniform under a conditional exchangeability assumption. Calibrated screening and a high-recall semantic guard produce candidate tokens for deterministic visual deduplication and joint spatiotemporal budget allocation. To validate NullTok, we apply it to two representative MLLMs and conduct extensive experiments on a set of video benchmarks. The experimental results demonstrate its effectiveness under a bounded visual token budget. For example, it achieves 65.81% and 68.85% on Video-MME using frozen LLaVA-Video-7B and Qwen3-VL-8B backbones, respectively, at a cap of 64 full-frame equivalents (FFE), without subtitles or audio. These results outperform all evaluated baselines on Video-MME under the same budget for both backbones. Code is available at https://github.com/potato-kitty/NullTok.",
+      "published": "2026-11-18T05:32:52Z",
+      "updated": "2026-12-03T14:49:02Z",
+      "paper_url": "http://arxiv.org/abs/2611.23881v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.23881v2",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "seed_topic": "vlm_core",
+      "matches": [
+        {
+          "topic_id": "vlm_core",
+          "topic_name": "VLM 与多模态理解",
+          "score": 0.423,
+          "level": "medium",
+          "reason": "关键词命中：multimodal large language model；arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": [
+            "multimodal large language model"
+          ],
+          "priority": 1.6,
+          "ranking_score": 0.6768,
+          "llm_reason": "论文面向多模态大模型的长视频理解与视觉 token 压缩，属于视频语言模型与多模态理解范畴，其免训练 token 选择机制可能迁移到 GUI Agent 的长时序屏幕视频或图像序列输入处理；但方法核心是统计校准式 token 筛选，并非视觉推理或视觉语言对齐训练，与 GUI Agent 的机制、训练方法和评测的直接联系有限，需人工复核其在实际 Agent 场景中的适用性。"
+        },
+        {
+          "topic_id": "vlm_efficiency",
+          "topic_name": "多模态推理效率与视觉 Token 压缩",
+          "score": 0.271,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 1.8,
+          "ranking_score": 0.4878
+        },
+        {
+          "topic_id": "ai_exploration",
+          "topic_name": "跨领域 AI 探索",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": [],
+          "priority": 0.65,
+          "ranking_score": 0.1222
+        },
+        {
+          "topic_id": "context_kv",
+          "topic_name": "上下文与 KV Cache 压缩",
+          "score": 0.177,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.2832
+        },
+        {
+          "topic_id": "degraded_navigation",
+          "topic_name": "地下退化环境导航",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 0.25,
+          "ranking_score": 0.039
+        },
+        {
+          "topic_id": "gui_agents",
+          "topic_name": "GUI Agent 与计算机操作",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": [],
+          "priority": 2.0,
+          "ranking_score": 0.25
+        },
+        {
+          "topic_id": "agent_memory",
+          "topic_name": "长任务压缩与 Agent 记忆",
+          "score": 0.115,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.184
+        }
+      ],
+      "best_match": {
+        "topic_id": "vlm_core",
+        "topic_name": "VLM 与多模态理解",
+        "score": 0.423,
+        "level": "medium",
+        "reason": "关键词命中：multimodal large language model；arXiv 分类重合：cs.AI、cs.CV",
+        "keyword_hits": [
+          "multimodal large language model"
+        ],
+        "priority": 1.6,
+        "ranking_score": 0.6768,
+        "llm_reason": "论文面向多模态大模型的长视频理解与视觉 token 压缩，属于视频语言模型与多模态理解范畴，其免训练 token 选择机制可能迁移到 GUI Agent 的长时序屏幕视频或图像序列输入处理；但方法核心是统计校准式 token 筛选，并非视觉推理或视觉语言对齐训练，与 GUI Agent 的机制、训练方法和评测的直接联系有限，需人工复核其在实际 Agent 场景中的适用性。"
+      },
+      "recommendation_kind": "recent",
+      "summary_status": "llm",
+      "summary_fingerprint": "8dd9950b15d37262f2f4ab537f233065b4f1d4cf67bb0581a8c9709b1e6acded",
+      "chinese_summary": {
+        "problem": "长视频输入到多模态大模型时视觉 token 数量过大，现有帧选择与 token 剪枝两阶段流程中，帧级相关性估计噪声会导致不可逆的证据丢失。",
+        "method": "提出免训练方法 NullTok：对每帧每个 patch，用 64 个组匹配的无关对照查询构造经验零分布，将目标查询的亲和度校准为同位置右尾蒙特卡洛 p 值；再经校准筛选与高召回语义守卫得到候选 token，最后做确定性视觉去重和时空预算联合分配。",
+        "innovation": "从查询相关证据的时空分布评估出发，用经验零分布与蒙特卡洛 p 值校准 token 相关性，替代易受噪声影响的帧级相关性估计；将校准筛选、语义守卫、视觉去重与时空预算分配整合为免训练流程。",
+        "evidence": "作者报告在冻结的 LLaVA-Video-7B 与 Qwen3-VL-8B 两个骨干上，于 64 个全帧等效 token 预算、无字幕无音频条件下，Video-MME 分别达到 65.81% 和 68.85%，并称在同预算下优于所评估的全部基线；摘要未给出其他基准的详细数字、消融或统计显著性，证据细节需阅读全文核实，且均为作者报告，未经独立验证。",
+        "limitations": "摘要未说明 64 个对照查询的构造方式与条件可交换性假设在真实视频中是否成立；未报告计算开销、延迟与显存占用；仅在两个骨干和有限基准上验证，跨模型与跨任务泛化性需全文确认。",
+        "why_relevant": "论文面向多模态大模型的长视频理解与视觉 token 压缩，属于视频语言模型与多模态理解范畴，其免训练 token 选择机制可能迁移到 GUI Agent 的长时序屏幕视频或图像序列输入处理；但方法核心是统计校准式 token 筛选，并非视觉推理或视觉语言对齐训练，与 GUI Agent 的机制、训练方法和评测的直接联系有限，需人工复核其在实际 Agent 场景中的适用性。"
+      },
+      "first_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2612.01873v1",
       "source": "arXiv",
       "title": "HouseBench: Would You Live in a Generated Floor Plan?",
@@ -25251,7 +26410,7 @@
         "llm_reason": "论文面向多模态大模型的流式视频理解与视频问答，涉及 KV cache 压缩以保留未来问题相关信息，与视频语言模型和多模态理解方向直接相关；其查询学习机制可能迁移到需要长上下文或流式处理的 GUI Agent 场景，但摘要未涉及 GUI 或视觉推理评测，需人工复核迁移可行性。"
       },
       "recommendation_kind": "recent",
-      "summary_status": "llm",
+      "summary_status": "cache",
       "summary_fingerprint": "fc9b07adf5b624576ad26ea1f79bb82b9306ffc3114c70e54bf2c79ae3aba90f",
       "chinese_summary": {
         "problem": "流式视频理解中，多模态大模型必须在未来问题未知的情况下压缩持续增长的 KV cache，容易丢失后续问题所需的信息。",
@@ -25262,7 +26421,7 @@
         "why_relevant": "论文面向多模态大模型的流式视频理解与视频问答，涉及 KV cache 压缩以保留未来问题相关信息，与视频语言模型和多模态理解方向直接相关；其查询学习机制可能迁移到需要长上下文或流式处理的 GUI Agent 场景，但摘要未涉及 GUI 或视觉推理评测，需人工复核迁移可行性。"
       },
       "first_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -26392,7 +27551,133 @@
         "why_relevant": "论文研究视觉 token 冗余与压缩，属于多模态大模型理解效率方向，与视觉语言模型、多模态理解直接相关；其方向感知的空间显著性估计涉及空间理解，压缩后保留空间覆盖的机制可能迁移到 GUI Agent 的高分辨率截图理解与推理效率优化。但论文重点是压缩效率而非视觉推理或 GUI 场景，摘要未涉及 GUI 评测，相关性为中等，需人工复核其空间理解实验是否覆盖细粒度定位类任务。"
       },
       "first_seen_at": "2026-11-12T08:06:41.859407+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.05939v1",
+      "source": "arXiv",
+      "title": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
+      "authors": [
+        "Ziwei Yan",
+        "Yunkai Dang",
+        "Tianyu Ding",
+        "Qi Fan",
+        "Wenbin Li",
+        "Yang Gao"
+      ],
+      "summary": "Cognitive science shows that human visual memory binds observations to their sources for reliable decisions. In recent years, multimodal large language models (MLLMs) have approached human visual reasoning ability, but processing high-resolution images remains challenging. Existing agent methods enhance the visual perception ability of MLLMs, and multi-agent systems further improve complex reasoning by splitting tasks and assigning them to specialized roles. However, as multi-agent interactions increase, the shared history grows longer without clear links between visual findings and reasoning conclusions. Inspired by cognitive science, we propose ESTA-Mem, an Event-Sourced, Typed, and Auditable Memory system that integrates interaction history into an evolving task state. Linked structures explicitly bind candidate answers to corresponding observations and verification records, while a memory agent proposes updates. Each agent receives these relations through a view tailored to its role, avoiding repeated reconstruction from mixed histories. This clarifies the current task state and next steps for each agent, making memory an active driver of multi-agent visual reasoning. We test our method on five high-resolution benchmarks. ESTA-Mem improves the baseline by 2.6 and 4.2 percentage points on V$^\\star$ and TreeBench, respectively, and outperforms the compared memory methods. Results show that memory organization itself matters, improving visual reasoning without stronger models or longer reasoning.",
+      "published": "2026-12-03T15:42:09Z",
+      "updated": "2026-12-03T15:42:09Z",
+      "paper_url": "http://arxiv.org/abs/2612.05939v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05939v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "seed_topic": "vlm_core",
+      "matches": [
+        {
+          "topic_id": "vlm_core",
+          "topic_name": "VLM 与多模态理解",
+          "score": 0.421,
+          "level": "medium",
+          "reason": "关键词命中：multimodal large language model、visual reasoning；arXiv 分类重合：cs.AI",
+          "keyword_hits": [
+            "multimodal large language model",
+            "visual reasoning"
+          ],
+          "priority": 1.6,
+          "ranking_score": 0.6736,
+          "llm_reason": "论文面向多模态大模型的高分辨率视觉推理，属于 VLM 与多模态理解方向；其多智能体记忆组织机制可能迁移到 GUI Agent 的长程交互与视觉证据追踪，与关注可迁移到 GUI Agent 的机制和评测相符。但论文核心是多智能体记忆架构而非视觉语言对齐或视觉指令微调，与关键词的直接重合有限，需人工复核其机制对 GUI 场景的适用性。"
+        },
+        {
+          "topic_id": "ai_exploration",
+          "topic_name": "跨领域 AI 探索",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": [],
+          "priority": 0.65,
+          "ranking_score": 0.1625
+        },
+        {
+          "topic_id": "agent_memory",
+          "topic_name": "长任务压缩与 Agent 记忆",
+          "score": 0.177,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.2832
+        },
+        {
+          "topic_id": "vlm_efficiency",
+          "topic_name": "多模态推理效率与视觉 Token 压缩",
+          "score": 0.156,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": [],
+          "priority": 1.8,
+          "ranking_score": 0.2808
+        },
+        {
+          "topic_id": "gui_agents",
+          "topic_name": "GUI Agent 与计算机操作",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": [],
+          "priority": 2.0,
+          "ranking_score": 0.188
+        },
+        {
+          "topic_id": "context_kv",
+          "topic_name": "上下文与 KV Cache 压缩",
+          "score": 0.083,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.1328
+        },
+        {
+          "topic_id": "degraded_navigation",
+          "topic_name": "地下退化环境导航",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": [],
+          "priority": 0.25,
+          "ranking_score": 0.00775
+        }
+      ],
+      "best_match": {
+        "topic_id": "vlm_core",
+        "topic_name": "VLM 与多模态理解",
+        "score": 0.421,
+        "level": "medium",
+        "reason": "关键词命中：multimodal large language model、visual reasoning；arXiv 分类重合：cs.AI",
+        "keyword_hits": [
+          "multimodal large language model",
+          "visual reasoning"
+        ],
+        "priority": 1.6,
+        "ranking_score": 0.6736,
+        "llm_reason": "论文面向多模态大模型的高分辨率视觉推理，属于 VLM 与多模态理解方向；其多智能体记忆组织机制可能迁移到 GUI Agent 的长程交互与视觉证据追踪，与关注可迁移到 GUI Agent 的机制和评测相符。但论文核心是多智能体记忆架构而非视觉语言对齐或视觉指令微调，与关键词的直接重合有限，需人工复核其机制对 GUI 场景的适用性。"
+      },
+      "recommendation_kind": "recent",
+      "summary_status": "llm",
+      "summary_fingerprint": "040ac428c2f513eff649e5c14ec649814bae938e6ac1e2df41f5d4a3109878aa",
+      "chinese_summary": {
+        "problem": "多智能体协作处理高分辨率图像时，共享交互历史不断变长，视觉发现与推理结论之间缺乏明确关联，导致各智能体难以把握当前任务状态和下一步行动。",
+        "method": "提出 ESTA-Mem，一种事件溯源、带类型、可审计的记忆系统，将多智能体交互历史整合为持续演化的任务状态；用链接结构把候选答案与对应观察和验证记录显式绑定，由记忆智能体提出更新，并按角色向各智能体提供定制化关系视图，避免从混杂历史中重复重建。",
+        "innovation": "将多智能体视觉推理的交互历史组织为事件溯源、带类型且可审计的结构化记忆，而非简单拼接历史；用显式链接把候选答案、视觉观察与验证记录绑定，使记忆成为推理的主动驱动；按智能体角色提供定制视图，减少重复重建并明确任务状态与下一步。",
+        "evidence": "作者报告在五个高分辨率基准上测试，V$^\\star$ 和 TreeBench 分别比基线提升 2.6 和 4.2 个百分点，并优于所比较的记忆方法；作者据此声称记忆组织本身即可改善视觉推理，无需更强模型或更长推理。上述均为作者报告，摘要未给出实验设置、基线细节、统计显著性，也未经独立验证。",
+        "limitations": "摘要未说明基线模型、五个基准的具体构成、消融实验与统计显著性；提升幅度较小，且未报告延迟、显存或计算开销，记忆系统的额外成本需阅读全文确认；可审计性与角色视图的实际效果缺乏定性或定量证据。",
+        "why_relevant": "论文面向多模态大模型的高分辨率视觉推理，属于 VLM 与多模态理解方向；其多智能体记忆组织机制可能迁移到 GUI Agent 的长程交互与视觉证据追踪，与关注可迁移到 GUI Agent 的机制和评测相符。但论文核心是多智能体记忆架构而非视觉语言对齐或视觉指令微调，与关键词的直接重合有限，需人工复核其机制对 GUI 场景的适用性。"
+      },
+      "first_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -26523,133 +27808,6 @@
       "retained_from_previous_run": true
     },
     {
-      "id": "2611.26318v1",
-      "source": "arXiv",
-      "title": "ResVision: Spectrum-Matched Resizing and Context-Preserving Inspection for Visual Reasoning",
-      "authors": [
-        "Guojian Zhan",
-        "Jiahao Xu",
-        "Yahui Liu",
-        "Yao Hu",
-        "Chuan Mu"
-      ],
-      "summary": "Agentic visual reasoning improves vision-language models by selectively enlarging evidence without adding new scene content, but the benefit depends on whether fine structure remains accessible and whether local observations stay grounded in the full scene. We identify three recurring bottlenecks: high-frequency detail can be attenuated during visual-token formation; spatially distributed evidence can remain encoded yet difficult for the language model to retrieve; and isolated crops can weaken whole-detail correspondence through scale and positional mismatch. ResVision addresses these limitations with two complementary components. Spectrum-Matched Resizing (SMR) estimates image complexity and selects an adaptive global sampling scale, avoiding unnecessary enlargement on simple inputs while allocating more visual tokens to detail-rich images. Context-Preserving Inspection (CPI) returns each inspected crop together with the complete working view, preserving local detail and global context across tool turns. We evaluate Direct and Agentic variants on four frontier VLMs and 29 benchmarks spanning six visual-reasoning families. Complete ResVision (Agentic Base plus SMR plus CPI) is best for every model, improving by 3.36 to 4.94 points over Direct Base and 1.87 to 2.94 points over Agentic Base. These results show that adaptive visual sampling and context-preserving inspection address distinct, complementary constraints in multimodal reasoning.",
-      "published": "2026-11-19T16:04:30Z",
-      "updated": "2026-11-19T16:04:30Z",
-      "paper_url": "http://arxiv.org/abs/2611.26318v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.26318v1",
-      "categories": [
-        "cs.CV"
-      ],
-      "seed_topic": "vlm_core",
-      "matches": [
-        {
-          "topic_id": "vlm_core",
-          "topic_name": "VLM 与多模态理解",
-          "score": 0.421,
-          "level": "high",
-          "reason": "关键词命中：vision-language model、visual reasoning、multimodal reasoning；arXiv 分类重合：cs.CV",
-          "keyword_hits": [
-            "vision-language model",
-            "visual reasoning",
-            "multimodal reasoning"
-          ],
-          "priority": 1.6,
-          "ranking_score": 0.6736,
-          "llm_reason": "论文研究视觉语言模型在视觉推理中的视觉 token 采样与局部证据检查机制，涉及多模态推理、视觉细节保留和工具式视觉检查流程，与 VLM 多模态理解方向直接相关；其自适应采样和上下文保持式检查思路可能迁移到 GUI Agent 的屏幕区域检查与视觉语言对齐，但摘要未涉及 GUI 场景或视频理解，需人工复核迁移性。"
-        },
-        {
-          "topic_id": "vlm_efficiency",
-          "topic_name": "多模态推理效率与视觉 Token 压缩",
-          "score": 0.271,
-          "level": "low",
-          "reason": "arXiv 分类重合：cs.CV",
-          "keyword_hits": [],
-          "priority": 1.8,
-          "ranking_score": 0.4878
-        },
-        {
-          "topic_id": "ai_exploration",
-          "topic_name": "跨领域 AI 探索",
-          "score": 0.188,
-          "level": "low",
-          "reason": "arXiv 分类重合：cs.CV",
-          "keyword_hits": [],
-          "priority": 0.65,
-          "ranking_score": 0.1222
-        },
-        {
-          "topic_id": "degraded_navigation",
-          "topic_name": "地下退化环境导航",
-          "score": 0.156,
-          "level": "low",
-          "reason": "arXiv 分类重合：cs.CV",
-          "keyword_hits": [],
-          "priority": 0.25,
-          "ranking_score": 0.039
-        },
-        {
-          "topic_id": "gui_agents",
-          "topic_name": "GUI Agent 与计算机操作",
-          "score": 0.062,
-          "level": "low",
-          "reason": "arXiv 分类重合：cs.CV",
-          "keyword_hits": [],
-          "priority": 2.0,
-          "ranking_score": 0.124
-        },
-        {
-          "topic_id": "context_kv",
-          "topic_name": "上下文与 KV Cache 压缩",
-          "score": 0.062,
-          "level": "low",
-          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
-          "keyword_hits": [],
-          "priority": 1.6,
-          "ranking_score": 0.0992
-        },
-        {
-          "topic_id": "agent_memory",
-          "topic_name": "长任务压缩与 Agent 记忆",
-          "score": 0.062,
-          "level": "low",
-          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
-          "keyword_hits": [],
-          "priority": 1.6,
-          "ranking_score": 0.0992
-        }
-      ],
-      "best_match": {
-        "topic_id": "vlm_core",
-        "topic_name": "VLM 与多模态理解",
-        "score": 0.421,
-        "level": "high",
-        "reason": "关键词命中：vision-language model、visual reasoning、multimodal reasoning；arXiv 分类重合：cs.CV",
-        "keyword_hits": [
-          "vision-language model",
-          "visual reasoning",
-          "multimodal reasoning"
-        ],
-        "priority": 1.6,
-        "ranking_score": 0.6736,
-        "llm_reason": "论文研究视觉语言模型在视觉推理中的视觉 token 采样与局部证据检查机制，涉及多模态推理、视觉细节保留和工具式视觉检查流程，与 VLM 多模态理解方向直接相关；其自适应采样和上下文保持式检查思路可能迁移到 GUI Agent 的屏幕区域检查与视觉语言对齐，但摘要未涉及 GUI 场景或视频理解，需人工复核迁移性。"
-      },
-      "recommendation_kind": "recent",
-      "summary_status": "cache",
-      "summary_fingerprint": "6b56a5426a53c1e464cc5ba78e6c768159f625487022b26a4ac2ae57e5225f9c",
-      "chinese_summary": {
-        "problem": "论文要解决的是：在 agentic 视觉推理中，选择性放大证据区域时，高频细节可能在视觉 token 形成阶段被削弱，空间分散的证据虽然被编码但语言模型难以检索，孤立裁剪会因尺度与位置不匹配而削弱局部与整体的对应关系。",
-        "method": "提出 ResVision，包含两个组件：Spectrum-Matched Resizing（SMR）估计图像复杂度并选择自适应全局采样尺度，对简单输入避免不必要放大、对细节丰富图像分配更多视觉 token；Context-Preserving Inspection（CPI）在每次工具调用返回被检查裁剪区域时同时返回完整工作视图，以保留局部细节与全局上下文。",
-        "innovation": "将自适应视觉采样与上下文保持式局部检查结合，分别针对视觉 token 形成阶段的细节衰减和工具轮次中的局部-全局对应问题；SMR 依据图像复杂度动态分配视觉 token，而非固定放大；CPI 在返回裁剪时附带完整工作视图，以缓解尺度与位置不匹配。",
-        "evidence": "作者报告在四个前沿 VLM 和覆盖六类视觉推理家族的 29 个基准上评估 Direct 与 Agentic 变体；完整 ResVision（Agentic Base 加 SMR 加 CPI）在每个模型上均为最佳，相对 Direct Base 提升 3.36 至 4.94 分，相对 Agentic Base 提升 1.87 至 2.94 分。上述为作者报告，摘要未给出各基准细节、统计显著性、计算开销或独立复现验证。",
-        "limitations": "摘要未说明 SMR 的复杂度估计方式、额外计算或显存开销、CPI 增加上下文长度后的成本，也未给出各基准分项结果与消融细节；提升幅度是否在统计上显著、是否对 GUI 等特定场景可迁移，需阅读全文确认。",
-        "why_relevant": "论文研究视觉语言模型在视觉推理中的视觉 token 采样与局部证据检查机制，涉及多模态推理、视觉细节保留和工具式视觉检查流程，与 VLM 多模态理解方向直接相关；其自适应采样和上下文保持式检查思路可能迁移到 GUI Agent 的屏幕区域检查与视觉语言对齐，但摘要未涉及 GUI 场景或视频理解，需人工复核迁移性。"
-      },
-      "first_seen_at": "2026-11-20T08:16:26.263944+00:00",
-      "last_seen_at": "2026-11-22T07:53:58.685622+00:00",
-      "retained_from_previous_run": true
-    },
-    {
       "id": "2611.07605v1",
       "source": "arXiv",
       "title": "The Gating Mechanism of KV Cache Eviction",
@@ -26767,7 +27925,7 @@
         "ranking_score": 0.6736,
         "llm_reason": "论文直接研究 KV cache 淘汰与压缩，核心是缓存条目重要性估计、softmax 内门控和淘汰后信息恢复，与你的 KV cache compression/eviction、长上下文推理方向高度一致；其关于可学习淘汰目标偏差的分析，对设计保持任务质量的缓存压缩方法有直接参考价值。但摘要未提供端到端延迟或显存证据，且实验模型与任务覆盖有限，相关性高不等于结论已充分验证。"
       },
-      "recommendation_kind": "recent",
+      "recommendation_kind": "historical",
       "summary_status": "cache",
       "summary_fingerprint": "9a83e9cdb0a66635dcd06df108af57e6b2d92430dea83b9df3349a5372f42aa2",
       "chinese_summary": {
@@ -26779,8 +27937,8 @@
         "why_relevant": "论文直接研究 KV cache 淘汰与压缩，核心是缓存条目重要性估计、softmax 内门控和淘汰后信息恢复，与你的 KV cache compression/eviction、长上下文推理方向高度一致；其关于可学习淘汰目标偏差的分析，对设计保持任务质量的缓存压缩方法有直接参考价值。但摘要未提供端到端延迟或显存证据，且实验模型与任务覆盖有限，相关性高不等于结论已充分验证。"
       },
       "first_seen_at": "2026-11-06T07:49:14.518346+00:00",
-      "last_seen_at": "2026-11-12T08:06:41.859407+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2611.06415v1",
@@ -27016,7 +28174,7 @@
         "llm_reason": "论文直接研究 KV cache 低比特量化这一核心方向，并同时报告内存压缩比与端到端解码吞吐，符合“保持任务质量且有实际延迟/内存证据”的偏好；其融合反量化-注意力 kernel 与长上下文推理场景也与研究方向高度一致。需注意其节省比例属于缓存压缩，不应与输入压缩或权重量化混用。"
       },
       "recommendation_kind": "recent",
-      "summary_status": "llm",
+      "summary_status": "cache",
       "summary_fingerprint": "8627699485d01744978ac7f8f7b3fd3a25e63c6f07e99286a65317322575fca1",
       "chinese_summary": {
         "problem": "长上下文推理与智能体负载下，KV cache 随解码不断增长且每步重读，成为 LLM 服务的内存与解码速度瓶颈；现有 KV 量化方法难以同时兼顾高精度、低内存和实际加速。",
@@ -27027,7 +28185,7 @@
         "why_relevant": "论文直接研究 KV cache 低比特量化这一核心方向，并同时报告内存压缩比与端到端解码吞吐，符合“保持任务质量且有实际延迟/内存证据”的偏好；其融合反量化-注意力 kernel 与长上下文推理场景也与研究方向高度一致。需注意其节省比例属于缓存压缩，不应与输入压缩或权重量化混用。"
       },
       "first_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -30743,7 +31901,7 @@
       },
       "first_seen_at": "2026-11-30T09:40:05.468615+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.34249v1",
@@ -32365,7 +33523,7 @@
         "llm_reason": "论文聚焦视觉语言模型的跨模态对齐机制（对比学习加最优传输正则），与视觉语言对齐这一研究方向直接相关，其对齐损失设计可能迁移到 GUI Agent 的多模态表征训练；但任务限于静态图文检索，不涉及视觉推理、空间理解或视频理解，也未涉及 GUI 场景与评测，因此属于机制层面的中等相关，需人工复核其方法细节与实验可靠性。"
       },
       "recommendation_kind": "historical",
-      "summary_status": "llm",
+      "summary_status": "cache",
       "summary_fingerprint": "84f3490338276b7c65f42dc5817758fddcec69f87eb2285cfd25f0eaa043fafb",
       "chinese_summary": {
         "problem": "现有视觉语言模型主要面向高资源语言优化，在越南语等低资源场景下的图文检索效果不佳，论文旨在构建面向越南语图文检索的基础视觉语言模型。",
@@ -32376,8 +33534,8 @@
         "why_relevant": "论文聚焦视觉语言模型的跨模态对齐机制（对比学习加最优传输正则），与视觉语言对齐这一研究方向直接相关，其对齐损失设计可能迁移到 GUI Agent 的多模态表征训练；但任务限于静态图文检索，不涉及视觉推理、空间理解或视频理解，也未涉及 GUI 场景与评测，因此属于机制层面的中等相关，需人工复核其方法细节与实验可靠性。"
       },
       "first_seen_at": "2026-11-30T09:40:05.468615+00:00",
-      "last_seen_at": "2026-11-30T09:40:05.468615+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2611.29255v1",
@@ -33376,7 +34534,7 @@
         "why_relevant": "论文直接研究视觉 token 剪枝这一核心方向，涉及 token 选择与注意力重分配，并关注质量与效率权衡；其误差分解和 logit bias 机制可为视觉 token 压缩方法设计提供参考。但摘要只报告准确率保留比例，未给出端到端延迟、显存或 KV 规模，效率收益需全文核实；与动态分辨率、多模态缓存和 GUI Agent 推理优化的直接联系有限。"
       },
       "first_seen_at": "2026-11-29T08:30:44.789364+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -33498,7 +34656,7 @@
       },
       "first_seen_at": "2026-11-22T07:53:58.685622+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.25574v1",
@@ -34121,7 +35279,7 @@
         "ranking_score": 0.6228,
         "llm_reason": "该论文直接研究多图 VLM 的视觉 token 剪枝与选择，属于视觉 token 裁剪、选择与多模态 token 压缩的核心方向；其不依赖注意力、在解码器前打分的流程与动态分辨率、多模态缓存等推理优化可组合；逐图平衡 Top-K 对多图或 GUI Agent 多截图场景的 token 预算控制有参考价值。但摘要未报告端到端延迟、整卡显存和 KV 规模，效率结论需人工复核全文中的效率测量。"
       },
-      "recommendation_kind": "recent",
+      "recommendation_kind": "historical",
       "summary_status": "cache",
       "summary_fingerprint": "90fc715d744e7288ca9d41a09e7c3b3a48a4abe4571892fbffe2c606ab867282",
       "chinese_summary": {
@@ -34133,8 +35291,8 @@
         "why_relevant": "该论文直接研究多图 VLM 的视觉 token 剪枝与选择，属于视觉 token 裁剪、选择与多模态 token 压缩的核心方向；其不依赖注意力、在解码器前打分的流程与动态分辨率、多模态缓存等推理优化可组合；逐图平衡 Top-K 对多图或 GUI Agent 多截图场景的 token 预算控制有参考价值。但摘要未报告端到端延迟、整卡显存和 KV 规模，效率结论需人工复核全文中的效率测量。"
       },
       "first_seen_at": "2026-11-05T07:49:08.934658+00:00",
-      "last_seen_at": "2026-11-17T08:57:05.623257+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2608.00232v2",
@@ -34261,7 +35419,7 @@
         "why_relevant": "论文直接涉及视觉token剪枝与多模态推理加速：其注意力视觉token剪枝、小模型到大模型的级联提前退出，以及同时报告准确率与端到端延迟的做法，与视觉token压缩和VLM推理优化的关注点一致。但应用场景是手术AR遮挡检测，并非GUI Agent或通用VLM基准，且未报告token/KV规模与整卡显存，效率证据以延迟为主；与动态分辨率、多模态缓存无直接关联，相关性属于方法层面而非场景层面，需人工复核其剪枝策略能否迁移。"
       },
       "first_seen_at": "2026-11-04T07:23:48.692602+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -34501,7 +35659,7 @@
       },
       "first_seen_at": "2026-11-23T08:48:00.478669+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.34776v1",
@@ -36515,7 +37673,7 @@
         "why_relevant": "论文研究视觉语言模型中的视觉 token 冗余与剪枝，直接关系多模态理解中的视觉信息保留与推理效率，其角色感知的 token 选择机制可能迁移到 GUI Agent 等需要高分辨率视觉输入的场景；但论文聚焦推理加速而非视觉推理能力或视觉语言对齐本身，与 GUI Agent 的训练方法和评测无直接对应，相关性偏机制层面，需人工复核其精度保持结论是否适用于目标场景。"
       },
       "first_seen_at": "2026-11-04T07:23:48.692602+00:00",
-      "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -37543,8 +38701,8 @@
         "ranking_score": 0.574,
         "llm_reason": "论文直接研究 computer-use agent 的长程桌面与 Web 操作、GUI grounding、动作规划、跨步经验复用与长流程任务完成，并区分 grounding 评测与完整交互执行，与我的 GUI Agent 与计算机操作方向高度一致；其经验飞轮、里程碑保留和错误后重试机制也对应错误恢复与跨应用泛化关注点。"
       },
-      "recommendation_kind": "recent",
-      "summary_status": "llm",
+      "recommendation_kind": "historical",
+      "summary_status": "cache",
       "summary_fingerprint": "d76150d4daeb038ae73caaee9f1b83c3b5373cdf8d720a9bb8f4602edd0cf12c",
       "chinese_summary": {
         "problem": "论文要解决如何把计算机操作智能体从单步动作扩展到复杂软件工作的问题，核心是让智能体获得能把决策与完整任务结果关联起来的规模化经验。",
@@ -37555,8 +38713,8 @@
         "why_relevant": "论文直接研究 computer-use agent 的长程桌面与 Web 操作、GUI grounding、动作规划、跨步经验复用与长流程任务完成，并区分 grounding 评测与完整交互执行，与我的 GUI Agent 与计算机操作方向高度一致；其经验飞轮、里程碑保留和错误后重试机制也对应错误恢复与跨应用泛化关注点。"
       },
       "first_seen_at": "2026-11-15T07:42:55.461046+00:00",
-      "last_seen_at": "2026-11-15T07:42:55.461046+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2306.11300v5",
@@ -40403,7 +41561,7 @@
       },
       "first_seen_at": "2026-11-29T08:30:44.789364+00:00",
       "last_seen_at": "2026-12-04T01:53:36.988343+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.11692v1",
@@ -40639,7 +41797,7 @@
         "ranking_score": 0.424,
         "llm_reason": "论文关注长程智能体推理中关键信息的精度保持与轨迹中决策点的识别，与“压缩/上下文管理是否丢失任务关键事实”的问题结构相近：它通过控制草稿接受来保护关键推理 token，可视为一种上下文精度分配策略，对长任务中关键状态维护有参考价值。但其核心是推测解码与草稿模型训练，并非历史摘要、轨迹压缩或记忆检索机制，且实验集中在编码智能体，与 GUI/Web 操作 Agent 及记忆巩固方向仅有间接联系，需人工复核其决策点识别方法能否迁移到轨迹压缩场景。"
       },
-      "recommendation_kind": "recent",
+      "recommendation_kind": "historical",
       "summary_status": "cache",
       "summary_fingerprint": "9ee6ce2e3ff3500825a54d26e514d369bf296916d42a440b810a12dcce06a0b1",
       "chinese_summary": {
@@ -40651,8 +41809,8 @@
         "why_relevant": "论文关注长程智能体推理中关键信息的精度保持与轨迹中决策点的识别，与“压缩/上下文管理是否丢失任务关键事实”的问题结构相近：它通过控制草稿接受来保护关键推理 token，可视为一种上下文精度分配策略，对长任务中关键状态维护有参考价值。但其核心是推测解码与草稿模型训练，并非历史摘要、轨迹压缩或记忆检索机制，且实验集中在编码智能体，与 GUI/Web 操作 Agent 及记忆巩固方向仅有间接联系，需人工复核其决策点识别方法能否迁移到轨迹压缩场景。"
       },
       "first_seen_at": "2026-11-15T07:42:55.461046+00:00",
-      "last_seen_at": "2026-11-16T07:48:00.177307+00:00",
-      "retained_from_previous_run": true
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2605.06728v3",
@@ -41032,6 +42190,127 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2611.26318v3",
+      "source": "arXiv",
+      "title": "ResVision: Spectrum-Matched Resizing and Context-Preserving Inspection for VLMs",
+      "authors": [
+        "Guojian Zhan",
+        "Jiahao Xu",
+        "Yahui Liu",
+        "Yao Hu",
+        "Chuan Mu"
+      ],
+      "summary": "Even on information-complete tasks, where the input image contains all the evidence needed to answer, a vision-language model can benefit from seeing the same pixels at a different scale. Bicubic upscaling of the whole image narrows the accuracy gap between single-pass inference and multi-turn crop-and-zoom, suggesting that the way pixels are mapped to tokens affects which details the model can use. We trace this dependence at three levels. (1) Within a token. The vision encoder attenuates high spatial frequencies, making fine patterns with opposite phases harder to distinguish. (2) Across neighboring tokens. Grid boundaries split patterns, and objects become harder to count separately when they share token positions. (3) Across turns. Re-encoding a zoomed crop in isolation resets its positional origin and changes its token scale, making it harder to relate the crop to the full scene. These findings motivate two training-free components. Spectrum-Matched Resizing (SMR) uses the image's spatial spectrum to bring fine detail into the encoder's passband. Context-Preserving Inspection (CPI) returns each enlarged crop together with the full working image in the same turn. ResVision (SMR+CPI) combines the two for agentic inference. Across 29 MM400 benchmarks (11,221 items), SMR raises Macro-29 by 0.73-2.66 percentage points over native-resolution Direct inference. On the same metric, ResVision scores 1.50-4.83 points above the existing VISTA baseline, reaching 79.20% on Kimi-K3, 77.84% on Qwen3.8-Flash-Next, 75.45% on GLM-5.3-Flash, and 74.93% on DeepSeek-V4.1-Flash.",
+      "published": "2026-11-19T16:04:30Z",
+      "updated": "2026-12-03T13:03:29Z",
+      "paper_url": "http://arxiv.org/abs/2611.26318v3",
+      "pdf_url": "https://arxiv.org/pdf/2611.26318v3",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "vlm_core",
+      "matches": [
+        {
+          "topic_id": "vlm_core",
+          "topic_name": "VLM 与多模态理解",
+          "score": 0.227,
+          "level": "low",
+          "reason": "关键词命中：vision-language model；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "vision-language model"
+          ],
+          "priority": 1.6,
+          "ranking_score": 0.3632
+        },
+        {
+          "topic_id": "vlm_efficiency",
+          "topic_name": "多模态推理效率与视觉 Token 压缩",
+          "score": 0.208,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 1.8,
+          "ranking_score": 0.3744
+        },
+        {
+          "topic_id": "ai_exploration",
+          "topic_name": "跨领域 AI 探索",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 0.65,
+          "ranking_score": 0.1014
+        },
+        {
+          "topic_id": "degraded_navigation",
+          "topic_name": "地下退化环境导航",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 0.25,
+          "ranking_score": 0.03125
+        },
+        {
+          "topic_id": "gui_agents",
+          "topic_name": "GUI Agent 与计算机操作",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": [],
+          "priority": 2.0,
+          "ranking_score": 0.188
+        },
+        {
+          "topic_id": "context_kv",
+          "topic_name": "上下文与 KV Cache 压缩",
+          "score": 0.094,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.1504
+        },
+        {
+          "topic_id": "agent_memory",
+          "topic_name": "长任务压缩与 Agent 记忆",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": [],
+          "priority": 1.6,
+          "ranking_score": 0.0992
+        }
+      ],
+      "best_match": {
+        "topic_id": "vlm_core",
+        "topic_name": "VLM 与多模态理解",
+        "score": 0.227,
+        "level": "low",
+        "reason": "关键词命中：vision-language model；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "vision-language model"
+        ],
+        "priority": 1.6,
+        "ranking_score": 0.3632
+      },
+      "recommendation_kind": "recent",
+      "summary_status": "fallback",
+      "summary_fingerprint": "a1e6d873452f652478fb82af81d157f776d2080b5d32a6a86427b94a8e076550",
+      "chinese_summary": {
+        "problem": "本篇未进入本次模型摘要额度，保留来源摘要供阅读。",
+        "method": "Even on information-complete tasks, where the input image contains all the evidence needed to answer, a vision-language model can benefit from seeing the same pixels at a different scale.",
+        "innovation": "本次未调用模型提取创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：vision-language model；arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-11-20T08:16:26.263944+00:00",
+      "last_seen_at": "2026-12-05T08:53:55.628099+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2611.12240v1",
       "source": "arXiv",
       "title": "Prune, Don't Merge: Expert Compression of Mixture-of-Experts LLMs on Multilingual Production Tasks",
@@ -41397,22 +42676,22 @@
     }
   ],
   "stats": {
-    "candidate_paper_count": 494,
-    "daily_candidate_paper_count": 494,
+    "candidate_paper_count": 617,
+    "daily_candidate_paper_count": 617,
     "conference_candidate_paper_count": 0,
-    "raw_daily_candidate_count": 598,
+    "raw_daily_candidate_count": 667,
     "daily_outside_cutoff_count": 30,
     "future_filtered_count": 0,
-    "daily_new_candidate_count": 469,
-    "daily_known_candidate_count": 25,
+    "daily_new_candidate_count": 577,
+    "daily_known_candidate_count": 40,
     "daily_backfill_days": 14,
     "daily_backfill_candidate_count": 0,
     "daily_backfill_added_count": 0,
     "min_daily_papers": 0,
-    "filtered_low_relevance_count": 74,
+    "filtered_low_relevance_count": 20,
     "days": 2,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-01T22:34:14.039442+00:00",
+    "collection_cutoff_iso": "2026-12-03T01:53:36.988343+00:00",
     "max_per_topic": 50,
     "max_new_papers": 10,
     "historical_daily_target": 4,
@@ -41420,8 +42699,8 @@
     "recent_new_count": 6,
     "already_collected_today": 0,
     "historical_query_window": [
-      "2021-11-05T01:53:36.988343+00:00",
-      "2022-11-05T01:53:36.988343+00:00"
+      "2025-11-05T08:53:55.628099+00:00",
+      "2026-11-05T08:53:55.628099+00:00"
     ],
     "max_new_conference_papers": 50,
     "sources": [
@@ -41451,8 +42730,8 @@
     "llm_attempt_count": 10,
     "llm_success_count": 10,
     "llm_failure_count": 0,
-    "summary_cache_hit_count": 23,
-    "summary_fallback_count": 2,
+    "summary_cache_hit_count": 34,
+    "summary_fallback_count": 6,
     "llm_concurrency": 2,
     "recent_history_days": 60,
     "successful_fetches": 14,
@@ -41481,25 +42760,25 @@
       "budget_month": "2026-12",
       "budget_timezone": "Asia/Shanghai",
       "monthly_budget_cny": 10.0,
-      "accounted_cny": 0.18642,
-      "successful_calls_estimated_cny": 0.18642,
+      "accounted_cny": 0.247542,
+      "successful_calls_estimated_cny": 0.247542,
       "uncertain_reserved_cny": 0.0,
-      "remaining_cny": 9.81358,
+      "remaining_cny": 9.752458,
       "daily_attempts": 10,
       "daily_attempt_limit": 10,
-      "monthly_attempts": 30,
+      "monthly_attempts": 40,
       "price_basis": "configured peak uncached prices; cache/off-peak discounts ignored",
       "model": "deepseek-flash"
     },
-    "paper_count": 320,
+    "paper_count": 330,
     "new_paper_count": 10,
-    "refreshed_paper_count": 25,
-    "retained_paper_count": 285,
+    "refreshed_paper_count": 40,
+    "retained_paper_count": 280,
     "retained_recent_low_count": 14,
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 900,
     "max_data_bytes": 8388608,
-    "data_bytes": 2662394,
+    "data_bytes": 2746924,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
