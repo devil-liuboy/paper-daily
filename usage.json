@@ -6064,6 +6064,19 @@
         "max_output_tokens": 1800,
         "input_cny_per_million": "2",
         "output_cny_per_million": "8"
+      },
+      {
+        "id": "6916fcca9cad4fc5b33e471cf3dc4801",
+        "day": "2026-12-09",
+        "started_at": "2026-12-09T20:34:29.775878+08:00",
+        "model": "deepseek-flash",
+        "status": "reserved",
+        "reserved_micros": 31980,
+        "charged_micros": 31980,
+        "input_token_bound": 8790,
+        "max_output_tokens": 1800,
+        "input_cny_per_million": "2",
+        "output_cny_per_million": "8"
       }
     ]
   }
