@@ -6601,13 +6601,17 @@
         "day": "2026-12-13",
         "started_at": "2026-12-13T22:21:41.063141+08:00",
         "model": "deepseek-flash",
-        "status": "reserved",
+        "status": "completed",
         "reserved_micros": 31968,
-        "charged_micros": 31968,
+        "charged_micros": 5508,
         "input_token_bound": 8784,
         "max_output_tokens": 1800,
         "input_cny_per_million": "2",
-        "output_cny_per_million": "8"
+        "output_cny_per_million": "8",
+        "finished_at": "2026-12-13T22:21:45.750700+08:00",
+        "outcome": "success",
+        "prompt_tokens": 934,
+        "completion_tokens": 455
       },
       {
         "id": "07c4a774cc6246ba9cb28009a546a5ea",
