@@ -6969,6 +6969,19 @@
         "outcome": "success",
         "prompt_tokens": 921,
         "completion_tokens": 464
+      },
+      {
+        "id": "0c1ff7e02d6f48b7820015a2c19d9b73",
+        "day": "2026-12-16",
+        "started_at": "2026-12-16T04:11:23.926056+08:00",
+        "model": "deepseek-flash",
+        "status": "reserved",
+        "reserved_micros": 31484,
+        "charged_micros": 31484,
+        "input_token_bound": 8542,
+        "max_output_tokens": 1800,
+        "input_cny_per_million": "2",
+        "output_cny_per_million": "8"
       }
     ]
   }
