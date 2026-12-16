@@ -1,6 +1,6 @@
 {
-  "generated_at": "Tue, 15 Dec 2026 20:07:35 +0000",
-  "generated_at_iso": "2026-12-15T20:07:35.546749+00:00",
+  "generated_at": "Wed, 16 Dec 2026 12:11:12 +0000",
+  "generated_at_iso": "2026-12-16T12:11:12.898971+00:00",
   "last_successful_collection_at": "2026-12-15T20:07:35.546749+00:00",
   "config_source": "file",
   "data_kind": "daily",
@@ -785,7 +785,7 @@
         "why_relevant": "论文直接针对 KV cache 压缩与稀疏注意力，属于研究方向核心；两阶段设计同时覆盖缓存淘汰与稀疏注意力，并提供端到端延迟和峰值显存测量，符合优先关注有实际系统证据方法的要求；多轮变体也与长上下文推理场景相关。需注意其收益为作者报告，且摘要未区分各阶段对压缩比与加速的贡献。"
       },
       "first_seen_at": "2026-11-11T07:38:42.511502+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -1435,7 +1435,7 @@
       },
       "first_seen_at": "2026-12-10T15:11:57.724088+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2507.13348v1",
@@ -1564,7 +1564,7 @@
         "why_relevant": "论文研究动态分辨率与视觉 token 压缩，直接对应研究方向中的 adaptive visual resolution、visual token compression 和 VLM 推理优化；按样本决定是否请求高分辨率，与视觉 token 选择/裁剪的自适应思路一致。但摘要未报告端到端延迟、显存和 token/KV 规模等效率指标，也未说明是否在控制模型、提示、分辨率条件下报告质量与效率权衡，相关性高但证据需人工复核。"
       },
       "first_seen_at": "2026-11-11T07:38:42.511502+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -1830,7 +1830,7 @@
         "why_relevant": "论文主题直接覆盖GUI agent、computer use、GUI grounding、桌面/Web/移动端操作与评测基准，与研究方向的第一优先级高度重合；但它是综述而非新方法或新实验，适合用于建立领域框架、梳理基准与数据来源，不能作为某项技术效果的独立证据。"
       },
       "first_seen_at": "2026-11-11T07:38:42.511502+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -2780,7 +2780,7 @@
         "why_relevant": "论文直接针对GUI grounding与computer use场景，构建高分辨率专业界面的截图定位基准，并提出基于规划器引导的搜索式定位方法，与研究方向中的GUI grounding、截图理解、桌面/专业应用操作高度相关；但需注意其评测以静态定位为主，不覆盖长流程交互任务成功率、跨步记忆和错误恢复，这些方面需阅读全文或另行评估。"
       },
       "first_seen_at": "2026-11-11T07:38:42.511502+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -3308,7 +3308,7 @@
         "why_relevant": "论文直接针对视觉token剪枝与VLM推理加速，属于视觉token选择/压缩与VLM加速方向；其twig引导剪枝涉及token选择信号设计，SSD涉及生成阶段加速，与多模态推理效率关注点一致。但摘要未报告端到端延迟、KV规模与整卡显存等指标，也未说明动态分辨率或缓存机制，效率证据需人工复核全文。"
       },
       "first_seen_at": "2026-11-16T07:48:00.177307+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -3442,7 +3442,7 @@
         "why_relevant": "论文直接研究视觉 token 选择与压缩，并将其用于 VLM 衍生的 VLA 模型，属于多模态推理效率与视觉 token 压缩的核心议题；其可微、性能驱动的选择机制与动态保留策略，对视觉 token 裁剪、选择及 VLM 推理优化有方法参考价值，且报告了端到端延迟与 FLOPs 的权衡。不过其场景是机器人 VLA 而非 GUI Agent，摘要未报告显存与 KV 规模，效率结论需结合全文的测量条件复核。"
       },
       "first_seen_at": "2026-11-16T07:48:00.177307+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -3695,7 +3695,7 @@
       },
       "first_seen_at": "2026-12-13T14:17:49.584563+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2609.11900v3",
@@ -3958,7 +3958,7 @@
         "why_relevant": "论文研究视觉语言模型在 GUI 截图上的视觉定位与注意力对齐，直接对应研究方向中可迁移到 GUI Agent 的机制与训练方法，也涉及视觉语言对齐；但其重点在 grounding 监督信号与坐标无关微调，而非通用视觉推理或视频理解，若关注 GUI Agent 的评测与训练细节则相关性较高，若关注通用多模态推理则属于场景特化，需要人工复核方法细节。"
       },
       "first_seen_at": "2026-11-20T08:16:26.263944+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -4096,7 +4096,7 @@
         "why_relevant": "论文直接研究 GUI agent 的截图理解与 GUI grounding、移动/Web/桌面跨平台操作和端到端导航任务成功率，并关注小模型端侧部署，与我的 GUI Agent 与计算机操作方向高度一致；同时区分了静态 grounding 评测（ScreenSpot 系列）与完整交互任务（AndroidWorld、OSWorld），便于判断两类证据。"
       },
       "first_seen_at": "2026-11-16T07:48:00.177307+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -4609,7 +4609,7 @@
         "why_relevant": "论文研究 LVLM 的视觉指令微调替代方案，涉及视觉感知与语言任务能力的对齐与融合，属于视觉语言对齐和多模态理解的方法层面，与研究方向相关；但其评测集中在视觉推理与指令跟随基准，未涉及 GUI Agent 场景或空间理解，迁移到 GUI Agent 需人工复核其表示融合机制与评测设置。"
       },
       "first_seen_at": "2026-11-16T07:48:00.177307+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -5382,7 +5382,7 @@
         "why_relevant": "论文直接研究 KV cache 量化，且按层分配 key/value 精度，属于缓存压缩而非输入压缩或权重量化；其敏感度分析、离线搜索和在线复用思路与我的 KV cache 压缩/量化及长上下文推理方向高度相关。但需注意其吞吐收益是相对 KIVI-KV8 的报告值，不能与 token 压缩或权重量化节省比例混用。"
       },
       "first_seen_at": "2026-11-21T08:08:30.352268+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -5507,7 +5507,7 @@
         "why_relevant": "直接针对 KV cache 压缩，同时覆盖键量化、缓存淘汰与 GPU-CPU 异构卸载，属于研究方向的核心主题；其极端压缩比例下的精度保持与长上下文推理场景与关注点高度一致。需注意其节省来自缓存压缩与卸载的组合，不能与权重量化或输入压缩的节省比例混用；且缺少端到端延迟证据，与“优先有实际延迟或内存证据”的偏好部分不匹配，需人工复核系统开销。"
       },
       "first_seen_at": "2026-11-21T08:08:30.352268+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -5637,7 +5637,7 @@
         "why_relevant": "论文直接研究多模态长上下文推理中的 KV cache 淘汰，属于你关注的核心方向（KV cache eviction、long context inference、VLM），且以任务质量与端到端解码延迟为报告指标，与“优先保持任务质量且有实际延迟/内存证据”的偏好一致。需注意其证据以作者报告的相对加速为主，缺少绝对内存与延迟细节，且方法针对多模态注意力头的模态偏好，若你的工作侧重纯文本 LLM 或 KV 量化，则需人工复核其可迁移性。"
       },
       "first_seen_at": "2026-11-21T08:08:30.352268+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -6534,7 +6534,7 @@
       },
       "first_seen_at": "2026-12-15T20:07:35.546749+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.25123v1",
@@ -6774,18 +6774,18 @@
         "ranking_score": 0.9072
       },
       "recommendation_kind": "historical",
-      "summary_status": "fallback",
+      "summary_status": "failed",
       "summary_fingerprint": "66a3383a35082174c1abffb4aaf1b68792d20d48f90ade9a1e8990aad398f310",
       "chinese_summary": {
-        "problem": "本篇未进入本次模型摘要额度，保留来源摘要供阅读。",
+        "problem": "模型摘要生成失败或被预算限制，本篇保留来源摘要，等待后续重试。",
         "method": "KV cache eviction has emerged as an effective solution to alleviate resource constraints faced by LLMs in long-context scenarios.",
-        "innovation": "本次未调用模型提取创新点。",
+        "innovation": "尚未生成模型创新点总结，请查看原文。",
         "evidence": "来源摘要可在论文原文中核验。",
         "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
         "why_relevant": "关键词命中：KV cache compression、KV cache eviction；arXiv 分类重合：cs.AI、cs.LG"
       },
       "first_seen_at": "2026-11-26T09:18:18.219595+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -7554,18 +7554,18 @@
         "ranking_score": 0.896
       },
       "recommendation_kind": "historical",
-      "summary_status": "fallback",
+      "summary_status": "failed",
       "summary_fingerprint": "7729c771f18df3022de0ecbc5787fc75eccefec113faf539ff12d3dd83c468b6",
       "chinese_summary": {
-        "problem": "本篇未进入本次模型摘要额度，保留来源摘要供阅读。",
+        "problem": "模型摘要生成失败或被预算限制，本篇保留来源摘要，等待后续重试。",
         "method": "Visual reasoning abilities play a crucial role in understanding complex multimodal data, advancing both domain-specific applications and artificial general intelligence (AGI).",
-        "innovation": "本次未调用模型提取创新点。",
+        "innovation": "尚未生成模型创新点总结，请查看原文。",
         "evidence": "来源摘要可在论文原文中核验。",
         "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
         "why_relevant": "关键词命中：vision-language model、vision language model、visual reasoning；arXiv 分类重合：cs.AI、cs.CV"
       },
       "first_seen_at": "2026-11-26T09:18:18.219595+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -7939,18 +7939,18 @@
         "ranking_score": 0.888
       },
       "recommendation_kind": "historical",
-      "summary_status": "fallback",
+      "summary_status": "failed",
       "summary_fingerprint": "58d18fe24c081cd7a03a8950b28fb3e7efdfac94e29c06e24f6d732f674149ef",
       "chinese_summary": {
-        "problem": "本篇未进入本次模型摘要额度，保留来源摘要供阅读。",
+        "problem": "模型摘要生成失败或被预算限制，本篇保留来源摘要，等待后续重试。",
         "method": "Graphical User Interface (GUI) tasks are vital for automating workflows such as software testing, user interface navigation.",
-        "innovation": "本次未调用模型提取创新点。",
+        "innovation": "尚未生成模型创新点总结，请查看原文。",
         "evidence": "来源摘要可在论文原文中核验。",
         "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
         "why_relevant": "关键词命中：GUI agent、GUI grounding；arXiv 分类重合：cs.CL、cs.HC"
       },
       "first_seen_at": "2026-11-26T09:18:18.219595+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -8470,7 +8470,7 @@
       },
       "first_seen_at": "2026-11-19T08:34:08.174012+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.02780v1",
@@ -8735,7 +8735,7 @@
         "why_relevant": "直接针对长时程网页 Agent 的历史轨迹压缩与上下文管理，多尺度折叠对应细粒度摘要与子任务级整合，与“压缩是否丢失任务关键事实、对长任务成功率与推理成本影响”的核心关切高度一致，且属 GUI/Web Agent 场景。"
       },
       "first_seen_at": "2026-12-06T08:40:07.988938+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -9118,7 +9118,7 @@
         "why_relevant": "论文直接研究 KV cache 压缩中的合并式压缩与淘汰式压缩对比，关注在低 KV 预算下保持生成质量，并报告吞吐收益，与上下文与 KV Cache 压缩方向高度一致；但摘要未涉及 prompt/context 压缩、KV 量化或稀疏注意力，且吞吐证据细节不足，需人工复核实验设置。"
       },
       "first_seen_at": "2026-12-06T08:40:07.988938+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -10269,7 +10269,7 @@
         "why_relevant": "论文直接针对视觉 token 压缩与动态剪枝，属于研究方向的核心主题；其动态、数据驱动的剪枝思路与视觉 token 选择、裁剪及自适应分辨率相关，且关注质量与效率权衡。但摘要未报告端到端延迟、KV 规模或整卡显存等效率指标，也未涉及多模态缓存或 GUI Agent 场景，效率收益需阅读全文核实。"
       },
       "first_seen_at": "2026-12-06T08:40:07.988938+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -10383,7 +10383,7 @@
         "llm_reason": "该论文直接针对KV缓存压缩这一核心方向，提出动态内存分配、残差合并与零样本适配机制，并报告了内存占用和吞吐量的端到端系统证据，与KV cache compression/eviction及长上下文推理的研究兴趣高度吻合。"
       },
       "recommendation_kind": "historical",
-      "summary_status": "llm",
+      "summary_status": "cache",
       "summary_fingerprint": "b0d610db6205f66fc71ae58569ee46bd899f2bf8845ad18379ef477144db4e80",
       "chinese_summary": {
         "problem": "长上下文LLM推理中KV缓存随序列线性增长、注意力计算呈二次复杂度，现有token剪枝或特征合并方法会造成不可逆信息损失或需要昂贵的参数重训练。",
@@ -10394,7 +10394,7 @@
         "why_relevant": "该论文直接针对KV缓存压缩这一核心方向，提出动态内存分配、残差合并与零样本适配机制，并报告了内存占用和吞吐量的端到端系统证据，与KV cache compression/eviction及长上下文推理的研究兴趣高度吻合。"
       },
       "first_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -10510,7 +10510,7 @@
         "llm_reason": "论文直接研究 token 剪枝与动态冗余 token 移除，属于上下文压缩和稀疏注意力相关方向，并明确涉及与 KV cache 压缩的结合；其分层剪枝机制和推理加速报告与你的研究方向高度相关。但需注意其核心是输入 token 剪枝而非 KV cache 淘汰或量化，节省比例不能直接等同于 KV cache 压缩收益。"
       },
       "recommendation_kind": "historical",
-      "summary_status": "llm",
+      "summary_status": "cache",
       "summary_fingerprint": "48c25d4c47ad5440aefcdfe3874087682ccd88604a8888577583e17d1a34ec76",
       "chinese_summary": {
         "problem": "论文针对长序列推理中注意力二次复杂度带来的计算开销，试图在推理过程中动态识别并剪除冗余输入 token，以降低计算量并加速推理。",
@@ -10521,7 +10521,7 @@
         "why_relevant": "论文直接研究 token 剪枝与动态冗余 token 移除，属于上下文压缩和稀疏注意力相关方向，并明确涉及与 KV cache 压缩的结合；其分层剪枝机制和推理加速报告与你的研究方向高度相关。但需注意其核心是输入 token 剪枝而非 KV cache 淘汰或量化，节省比例不能直接等同于 KV cache 压缩收益。"
       },
       "first_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -11429,7 +11429,7 @@
         "llm_reason": "论文研究多模态大语言模型中的视觉 token 剪枝与空间代表性选择，直接关联 VLM 多模态理解中的视觉 token 效率与空间理解机制，其 token 选择策略可能迁移到 GUI Agent 等需要高效视觉输入的场景；但论文聚焦分割任务而非通用视觉推理或 GUI 交互，方法在 GUI 场景的适用性需人工复核。"
       },
       "recommendation_kind": "historical",
-      "summary_status": "llm",
+      "summary_status": "cache",
       "summary_fingerprint": "1410b2381085afb1cb52c1ebe3a335cc2a7ef33dd3f991cc391e24c35f62fdff",
       "chinese_summary": {
         "problem": "论文针对多模态大语言模型在指令视觉分割（IVS）任务中推理成本高的问题，尤其是视频场景下的视觉 token 冗余，试图在保持分割精度的同时减少 token 数量以加速推理。",
@@ -11440,7 +11440,7 @@
         "why_relevant": "论文研究多模态大语言模型中的视觉 token 剪枝与空间代表性选择，直接关联 VLM 多模态理解中的视觉 token 效率与空间理解机制，其 token 选择策略可能迁移到 GUI Agent 等需要高效视觉输入的场景；但论文聚焦分割任务而非通用视觉推理或 GUI 交互，方法在 GUI 场景的适用性需人工复核。"
       },
       "first_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -11702,7 +11702,7 @@
         "llm_reason": "论文直接研究视觉语言模型的细粒度视觉理解与视觉 token 效率问题，涉及文本语义引导的视觉选择与视觉编码增强，属于 VLM 多模态理解与视觉语言对齐范畴；其无需重训练的轻量集成思路可能迁移到 GUI Agent 的界面元素定位与细粒度视觉推理场景，但摘要未涉及 GUI 或 Agent 评测，迁移效果需人工复核。"
       },
       "recommendation_kind": "historical",
-      "summary_status": "llm",
+      "summary_status": "cache",
       "summary_fingerprint": "788ad742e918e369e2ce61f06ae1c3ada7fbb0191755bc813bb096fbfc9b39e9",
       "chinese_summary": {
         "problem": "现有视觉语言模型为提升细粒度视觉推理而采用图像裁剪并将所有子图编码输入，导致视觉 token 数量显著增加、效率下降并可能干扰 LLM；论文旨在不重新训练 VLM 的前提下，以轻量通用框架增强细粒度视觉理解并控制视觉 token 开销。",
@@ -11713,7 +11713,7 @@
         "why_relevant": "论文直接研究视觉语言模型的细粒度视觉理解与视觉 token 效率问题，涉及文本语义引导的视觉选择与视觉编码增强，属于 VLM 多模态理解与视觉语言对齐范畴；其无需重训练的轻量集成思路可能迁移到 GUI Agent 的界面元素定位与细粒度视觉推理场景，但摘要未涉及 GUI 或 Agent 评测，迁移效果需人工复核。"
       },
       "first_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
+      "last_seen_at": "2026-12-16T12:11:12.898971+00:00",
       "retained_from_previous_run": false
     },
     {
@@ -12868,7 +12868,7 @@
       },
       "first_seen_at": "2026-11-28T08:46:13.585622+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2605.27932v2",
@@ -13893,7 +13893,7 @@
       },
       "first_seen_at": "2026-12-04T01:53:36.988343+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2610.36671v1",
@@ -14529,7 +14529,7 @@
       },
       "first_seen_at": "2026-12-15T20:07:35.546749+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.10406v1",
@@ -14662,7 +14662,7 @@
       },
       "first_seen_at": "2026-12-08T11:45:41.888816+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.05304v1",
@@ -17607,7 +17607,7 @@
       },
       "first_seen_at": "2026-12-11T16:14:02.085573+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.24969v1",
@@ -18849,7 +18849,7 @@
       },
       "first_seen_at": "2026-12-14T15:26:58.894903+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.15254v1",
@@ -20832,7 +20832,7 @@
       },
       "first_seen_at": "2026-12-08T11:45:41.888816+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.01864v1",
@@ -23775,7 +23775,7 @@
       },
       "first_seen_at": "2026-12-15T20:07:35.546749+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.19628v1",
@@ -23904,7 +23904,7 @@
       },
       "first_seen_at": "2026-12-15T20:07:35.546749+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.10826v1",
@@ -24034,7 +24034,7 @@
       },
       "first_seen_at": "2026-12-08T11:45:41.888816+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.06109v2",
@@ -24162,7 +24162,7 @@
       },
       "first_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.28256v2",
@@ -24662,7 +24662,7 @@
       },
       "first_seen_at": "2026-12-09T12:30:51.085486+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.41434v1",
@@ -26218,7 +26218,7 @@
       },
       "first_seen_at": "2026-12-15T20:07:35.546749+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.07173v2",
@@ -26858,7 +26858,7 @@
       },
       "first_seen_at": "2026-12-07T09:38:27.859535+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.02243v1",
@@ -29259,7 +29259,7 @@
       },
       "first_seen_at": "2026-12-04T01:53:36.988343+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.24795v1",
@@ -32836,7 +32836,7 @@
       },
       "first_seen_at": "2026-12-04T01:53:36.988343+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.16572v1",
@@ -34344,7 +34344,7 @@
       },
       "first_seen_at": "2026-12-10T15:11:57.724088+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.10361v1",
@@ -34471,7 +34471,7 @@
       },
       "first_seen_at": "2026-12-10T15:11:57.724088+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.06007v1",
@@ -34597,7 +34597,7 @@
       },
       "first_seen_at": "2026-12-05T08:53:55.628099+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.00844v1",
@@ -35105,7 +35105,7 @@
       },
       "first_seen_at": "2026-12-15T20:07:35.546749+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.15338v1",
@@ -38107,7 +38107,7 @@
       },
       "first_seen_at": "2026-12-13T14:17:49.584563+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.34232v1",
@@ -38551,7 +38551,7 @@
       },
       "first_seen_at": "2026-12-13T14:17:49.584563+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.01782v1",
@@ -39673,7 +39673,7 @@
       },
       "first_seen_at": "2026-12-13T14:17:49.584563+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.40408v2",
@@ -46470,7 +46470,7 @@
       },
       "first_seen_at": "2026-12-13T14:17:49.584563+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.27973v2",
@@ -50270,7 +50270,7 @@
       },
       "first_seen_at": "2026-11-15T07:42:55.461046+00:00",
       "last_seen_at": "2026-12-15T20:07:35.546749+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2606.10944v5",
@@ -54238,31 +54238,31 @@
     }
   ],
   "stats": {
-    "candidate_paper_count": 624,
-    "daily_candidate_paper_count": 624,
+    "candidate_paper_count": 342,
+    "daily_candidate_paper_count": 342,
     "conference_candidate_paper_count": 0,
-    "raw_daily_candidate_count": 684,
-    "daily_outside_cutoff_count": 22,
+    "raw_daily_candidate_count": 347,
+    "daily_outside_cutoff_count": 0,
     "future_filtered_count": 0,
-    "daily_new_candidate_count": 583,
-    "daily_known_candidate_count": 41,
+    "daily_new_candidate_count": 320,
+    "daily_known_candidate_count": 22,
     "daily_backfill_days": 14,
     "daily_backfill_candidate_count": 0,
     "daily_backfill_added_count": 0,
     "min_daily_papers": 0,
-    "filtered_low_relevance_count": 38,
+    "filtered_low_relevance_count": 5,
     "days": 2,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-13T15:26:58.894903+00:00",
+    "collection_cutoff_iso": "2026-12-14T20:07:35.546749+00:00",
     "max_per_topic": 50,
     "max_new_papers": 10,
     "historical_daily_target": 4,
-    "historical_new_count": 4,
-    "recent_new_count": 6,
-    "already_collected_today": 0,
+    "historical_new_count": 0,
+    "recent_new_count": 0,
+    "already_collected_today": 10,
     "historical_query_window": [
-      "2024-11-15T20:07:35.546749+00:00",
-      "2025-11-15T20:07:35.546749+00:00"
+      "2024-11-16T12:11:12.898971+00:00",
+      "2025-11-16T12:11:12.898971+00:00"
     ],
     "max_new_conference_papers": 50,
     "sources": [
@@ -54279,8 +54279,9 @@
     "source_stats": {
       "arXiv": {
         "type": "arxiv",
-        "successful_fetches": 7,
-        "failed_fetches": 0
+        "successful_fetches": 0,
+        "failed_fetches": 7,
+        "last_error": "HTTP Error 503: Service Unavailable"
       },
       "arXiv history": {
         "type": "arxiv",
@@ -54289,15 +54290,15 @@
       }
     },
     "llm_enabled": true,
-    "llm_attempt_count": 10,
-    "llm_success_count": 10,
-    "llm_failure_count": 0,
-    "summary_cache_hit_count": 35,
-    "summary_fallback_count": 6,
+    "llm_attempt_count": 3,
+    "llm_success_count": 0,
+    "llm_failure_count": 3,
+    "summary_cache_hit_count": 19,
+    "summary_fallback_count": 0,
     "llm_concurrency": 2,
     "recent_history_days": 60,
-    "successful_fetches": 14,
-    "failed_fetches": 0,
+    "successful_fetches": 7,
+    "failed_fetches": 7,
     "successful_conference_fetches": 0,
     "failed_conference_fetches": 0,
     "skipped_cached_conference_years": 0,
@@ -54333,14 +54334,14 @@
       "model": "deepseek-flash"
     },
     "paper_count": 420,
-    "new_paper_count": 10,
-    "refreshed_paper_count": 41,
-    "retained_paper_count": 369,
-    "retained_recent_low_count": 17,
+    "new_paper_count": 0,
+    "refreshed_paper_count": 22,
+    "retained_paper_count": 398,
+    "retained_recent_low_count": 18,
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 900,
     "max_data_bytes": 8388608,
-    "data_bytes": 3508248,
+    "data_bytes": 3508385,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
