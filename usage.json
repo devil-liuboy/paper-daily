@@ -8023,6 +8023,19 @@
         "outcome": "success",
         "prompt_tokens": 927,
         "completion_tokens": 561
+      },
+      {
+        "id": "8f06391a22884bff85a6bb73d7ec1150",
+        "day": "2026-12-23",
+        "started_at": "2026-12-23T15:03:49.250655+08:00",
+        "model": "deepseek-flash",
+        "status": "reserved",
+        "reserved_micros": 30762,
+        "charged_micros": 30762,
+        "input_token_bound": 8181,
+        "max_output_tokens": 1800,
+        "input_cny_per_million": "2",
+        "output_cny_per_million": "8"
       }
     ]
   }
