@@ -8556,13 +8556,17 @@
         "day": "2026-12-26",
         "started_at": "2026-12-26T15:09:13.781374+08:00",
         "model": "deepseek-flash",
-        "status": "reserved",
+        "status": "completed",
         "reserved_micros": 31296,
-        "charged_micros": 31296,
+        "charged_micros": 6656,
         "input_token_bound": 8448,
         "max_output_tokens": 1800,
         "input_cny_per_million": "2",
-        "output_cny_per_million": "8"
+        "output_cny_per_million": "8",
+        "finished_at": "2026-12-26T15:09:19.378174+08:00",
+        "outcome": "success",
+        "prompt_tokens": 972,
+        "completion_tokens": 589
       },
       {
         "id": "895b7d3d7c4647828f7ded2a4a310128",
