@@ -9452,6 +9452,21 @@
         "prompt_tokens": 1033,
         "completion_tokens": 601
       }
+    ],
+    "2027-01": [
+      {
+        "id": "7099f84ac60b4a9f9b14187b9ece83dd",
+        "day": "2027-01-01",
+        "started_at": "2027-01-01T16:02:50.113286+08:00",
+        "model": "deepseek-flash",
+        "status": "reserved",
+        "reserved_micros": 31540,
+        "charged_micros": 31540,
+        "input_token_bound": 8570,
+        "max_output_tokens": 1800,
+        "input_cny_per_million": "2",
+        "output_cny_per_million": "8"
+      }
     ]
   }
 }
