@@ -9748,13 +9748,17 @@
         "day": "2027-01-02",
         "started_at": "2027-01-02T15:42:24.276773+08:00",
         "model": "deepseek-flash",
-        "status": "reserved",
+        "status": "completed",
         "reserved_micros": 31868,
-        "charged_micros": 31868,
+        "charged_micros": 6582,
         "input_token_bound": 8734,
         "max_output_tokens": 1800,
         "input_cny_per_million": "2",
-        "output_cny_per_million": "8"
+        "output_cny_per_million": "8",
+        "finished_at": "2027-01-02T15:42:31.771518+08:00",
+        "outcome": "success",
+        "prompt_tokens": 943,
+        "completion_tokens": 587
       },
       {
         "id": "6cd729ca1eac4f27a80c97b7ead7b8e1",
